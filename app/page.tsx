@@ -282,11 +282,11 @@ export default function Home() {
             {[
               {
                 name: "Julian Brown",
-                bio: "30+ years of combined experience in personal training and fitness coaching. 15+ years successfully owning and operating a personal training business with a proven track record of client results, long-term retention, and business sustainability.",
+                bio: "AAU Mr. Universe — Classic Physique Division. Pro natural bodybuilder and former Division I baseball player. Julian has 15+ years of personal training experience and has co-owned a successful private training business in the greater Phoenix area since 2010. He brings elite athletic pedigree and real-world business results to every client he coaches.",
               },
               {
                 name: "David Reuter",
-                bio: "Veteran fitness professional with deep expertise in training methodology and gym operations. Co-founder of a successful private training facility with decades of hands-on experience building client-centered businesses.",
+                bio: "Former Division I wrestler, high school wrestling coach, and competitive bodybuilder with 15+ years of fitness industry experience. David has co-built and operated a thriving personal training business in Phoenix since 2010. His background in high-performance athletics gives him a unique edge in training methodology and client retention.",
               },
             ].map((instructor) => (
               <div
