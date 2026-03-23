@@ -152,7 +152,6 @@ export default function Home() {
               <div key={i.name} style={{ background: "#1a1a1a", border: "1px solid #2a2a2a", borderRadius: "8px", overflow: "hidden" }}>
                 <img src={i.photo} alt={i.name} style={{ width: "100%", aspectRatio: "1/1", objectFit: "cover", objectPosition: "top", display: "block" }} />
                 <div style={{ padding: "1.5rem" }}>
-                  <h3 style={{ fontWeight: 900, fontSize: "1.1875rem", marginBottom: "1rem", color: "#fff" }}>{i.name}</h3>
                   <ul style={{ listStyle: "none", padding: 0, margin: 0 }}>
                     {i.credentials.map((c) => (
                       <li key={c} style={{ color: "#aaa", fontSize: "1rem", lineHeight: 2, display: "flex", gap: "0.625rem" }}>
