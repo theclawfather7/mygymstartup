@@ -37,8 +37,8 @@ export default function Home() {
         <span style={{ fontWeight: 900, fontSize: "1.25rem", letterSpacing: "-0.02em" }}>
           MY<span style={{ color: R }}>GYM</span> STARTUP
         </span>
-        <a href="#enroll" style={{ background: R, color: "#fff", fontWeight: 700, padding: "0.6rem 1.5rem", borderRadius: "4px", fontSize: "0.9rem", textTransform: "uppercase", letterSpacing: "0.06em" }}>
-          Enroll — $197
+        <a href="#enroll" style={{ background: R, color: "#fff", fontWeight: 700, padding: "0.6rem 1.25rem", borderRadius: "4px", fontSize: "0.8rem", textTransform: "uppercase", letterSpacing: "0.04em", whiteSpace: "nowrap" }}>
+          Enroll $197
         </a>
       </nav>
 
@@ -148,9 +148,6 @@ export default function Home() {
               },
             ].map((i) => (
               <div key={i.name} style={{ background: "#1a1a1a", border: "1px solid #2a2a2a", borderRadius: "8px", padding: "1.75rem" }}>
-                <div style={{ width: "48px", height: "48px", background: R, borderRadius: "4px", display: "flex", alignItems: "center", justifyContent: "center", fontWeight: 900, fontSize: "1.25rem", color: "#fff", marginBottom: "1.125rem" }}>
-                  {i.name.charAt(0)}
-                </div>
                 <h3 style={{ fontWeight: 900, fontSize: "1.1875rem", marginBottom: "1rem", color: "#fff" }}>{i.name}</h3>
                 <ul style={{ listStyle: "none", padding: 0, margin: 0 }}>
                   {i.credentials.map((c) => (
