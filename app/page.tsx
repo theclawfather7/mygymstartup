@@ -116,13 +116,10 @@ export default function Home() {
         style={{
           minHeight: "100vh",
           paddingTop: "80px",
-          backgroundImage: "url('/yard-hero.jpg')",
-          backgroundSize: "cover",
-          backgroundPosition: "center",
+          background: "linear-gradient(160deg, #0a0a0a 0%, #1a0000 50%, #0a0a0a 100%)",
         }}
       >
-        {/* Dark overlay */}
-        <div className="absolute inset-0" style={{ background: "linear-gradient(to bottom, rgba(0,0,0,0.82) 0%, rgba(0,0,0,0.75) 60%, rgba(10,10,10,1) 100%)" }} />
+        <div className="absolute inset-0" style={{ background: "radial-gradient(ellipse at 50% 40%, rgba(204,0,0,0.12) 0%, transparent 70%)" }} />
 
         <div className="relative z-10 max-w-4xl mx-auto">
           <p style={{ color: "#cc0000", fontWeight: 700, fontSize: "0.75rem", letterSpacing: "0.3em", textTransform: "uppercase", marginBottom: "1rem" }}>
