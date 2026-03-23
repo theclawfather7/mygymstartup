@@ -17,6 +17,9 @@ body {
   background: #0a0a0a;
   color: #f0f0f0;
   font-family: 'Inter', sans-serif;
+  font-size: 18px;
+  line-height: 1.75;
+  -webkit-font-smoothing: antialiased;
 }
 
 /* Graffiti-inspired text effect */
