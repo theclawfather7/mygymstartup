@@ -282,7 +282,7 @@ export default function Home() {
             {[
               {
                 name: "Julian Brown",
-                bio: "AAU Mr. Universe — Classic Physique Division. Pro natural bodybuilder and former Division I baseball player. Julian has 15+ years of personal training experience and has co-owned a successful private training business in the greater Phoenix area since 2010. He brings elite athletic pedigree and real-world business results to every client he coaches.",
+                bio: "2021 AAU Mr. Universe — Classic Physique Division. Pro natural bodybuilder and former Division I baseball player. Julian has 15+ years of personal training experience and has co-owned a successful private training business in the greater Phoenix area since 2010. He brings elite athletic pedigree and real-world business results to every client he coaches.",
               },
               {
                 name: "David Reuter",
