@@ -1,5 +1,6 @@
 "use client";
 import { useState } from "react";
+import EmailPopup from "./components/EmailPopup";
 
 const modules = [
   { num: "01", title: "Foundations of a Successful Trainer", points: ["Characteristics of top earners", "Professionalism, reliability, and client trust", "Why consistency beats perfection"] },
@@ -29,6 +30,7 @@ export default function Home() {
 
   return (
     <main style={{ background: "#0a0a0a", color: "#f0f0f0", fontFamily: "Inter, sans-serif" }}>
+      <EmailPopup />
 
       {/* NAV */}
       <nav style={{ background: "rgba(10,10,10,0.97)", borderBottom: `2px solid ${R}`, position: "fixed", top: 0, width: "100%", zIndex: 50, padding: "1.1rem 2rem", display: "flex", justifyContent: "space-between", alignItems: "center" }}>
