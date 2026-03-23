@@ -140,22 +140,27 @@ export default function Home() {
             {[
               {
                 name: "Julian Brown",
+                photo: "/julian-brown.png",
                 credentials: ["2021 AAU Mr. Universe — Classic Physique", "Pro Natural Bodybuilder", "Former D1 Baseball Player", "15+ Years Personal Training"],
               },
               {
                 name: "David Reuter",
+                photo: "/dave-reuter.png",
                 credentials: ["Former D1 Wrestler & HS Wrestling Coach", "Competitive Bodybuilder", "15+ Years Fitness Industry", "Co-owner since 2010"],
               },
             ].map((i) => (
-              <div key={i.name} style={{ background: "#1a1a1a", border: "1px solid #2a2a2a", borderRadius: "8px", padding: "1.75rem" }}>
-                <h3 style={{ fontWeight: 900, fontSize: "1.1875rem", marginBottom: "1rem", color: "#fff" }}>{i.name}</h3>
-                <ul style={{ listStyle: "none", padding: 0, margin: 0 }}>
-                  {i.credentials.map((c) => (
-                    <li key={c} style={{ color: "#aaa", fontSize: "1rem", lineHeight: 2, display: "flex", gap: "0.625rem" }}>
-                      <span style={{ color: R, flexShrink: 0 }}>▸</span>{c}
-                    </li>
-                  ))}
-                </ul>
+              <div key={i.name} style={{ background: "#1a1a1a", border: "1px solid #2a2a2a", borderRadius: "8px", overflow: "hidden" }}>
+                <img src={i.photo} alt={i.name} style={{ width: "100%", aspectRatio: "1/1", objectFit: "cover", objectPosition: "top", display: "block" }} />
+                <div style={{ padding: "1.5rem" }}>
+                  <h3 style={{ fontWeight: 900, fontSize: "1.1875rem", marginBottom: "1rem", color: "#fff" }}>{i.name}</h3>
+                  <ul style={{ listStyle: "none", padding: 0, margin: 0 }}>
+                    {i.credentials.map((c) => (
+                      <li key={c} style={{ color: "#aaa", fontSize: "1rem", lineHeight: 2, display: "flex", gap: "0.625rem" }}>
+                        <span style={{ color: R, flexShrink: 0 }}>▸</span>{c}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
               </div>
             ))}
           </div>
