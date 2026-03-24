@@ -50,10 +50,10 @@ function FaqItem({ q, a }: { q: string; a: string }) {
         style={{ width: "100%", display: "flex", justifyContent: "space-between", alignItems: "center", gap: "1.5rem", padding: "1.5rem 0", background: "none", border: "none", cursor: "pointer", textAlign: "left" }}
       >
         <span style={{ fontWeight: 600, fontSize: "1.0625rem", color: "#fff", lineHeight: 1.4 }}>{q}</span>
-        <span style={{ color: "#999", fontSize: "1.25rem", flexShrink: 0, transition: "transform 0.2s", display: "inline-block", transform: open ? "rotate(45deg)" : "none" }}>+</span>
+        <span style={{ color: "#e0e0e0", fontSize: "1.25rem", flexShrink: 0, transition: "transform 0.2s", display: "inline-block", transform: open ? "rotate(45deg)" : "none" }}>+</span>
       </button>
       {open && (
-        <p style={{ color: "#bbb", fontSize: "1rem", lineHeight: 1.8, paddingBottom: "1.5rem", margin: 0 }}>{a}</p>
+        <p style={{ color: "#e0e0e0", fontSize: "1rem", lineHeight: 1.8, paddingBottom: "1.5rem", margin: 0 }}>{a}</p>
       )}
     </div>
   );
@@ -97,7 +97,7 @@ export default function Home() {
           <h1 style={{ fontSize: "clamp(2.5rem, 6vw, 4rem)", fontWeight: 800, lineHeight: 1.1, letterSpacing: "-0.03em", color: "#fff", marginBottom: "1.75rem" }}>
             Stop training <span style={{ color: "#ff4444" }}>other<br />people&apos;s members.</span>
           </h1>
-          <p style={{ fontSize: "1.1875rem", color: "#ddd", lineHeight: 1.75, maxWidth: "540px", margin: "0 auto 2.5rem" }}>
+          <p style={{ fontSize: "1.1875rem", color: "#f0f0f0", lineHeight: 1.75, maxWidth: "540px", margin: "0 auto 2.5rem" }}>
             A practical course for fitness professionals who are ready to open their own gym — built by two owners with 30+ years of combined experience and 15 years of running a successful private facility.
           </p>
           <div style={{ display: "flex", gap: "0.875rem", justifyContent: "center", flexWrap: "wrap" }}>
@@ -114,7 +114,7 @@ export default function Home() {
       {/* WHAT YOU GET */}
       <div style={{ borderTop: "2px solid #0f0f0f", maxWidth: "720px", margin: "0 auto" }} />
       <section style={{ maxWidth: "720px", margin: "0 auto", padding: "6rem 2rem" }}>
-        <p style={{ fontSize: "0.8125rem", fontWeight: 600, letterSpacing: "0.12em", color: "#999", textTransform: "uppercase", marginBottom: "1rem" }}>What You&apos;ll Learn</p>
+        <p style={{ fontSize: "0.8125rem", fontWeight: 600, letterSpacing: "0.12em", color: "#e0e0e0", textTransform: "uppercase", marginBottom: "1rem" }}>What You&apos;ll Learn</p>
         <h2 style={{ fontSize: "clamp(1.75rem, 4vw, 2.5rem)", fontWeight: 800, letterSpacing: "-0.025em", marginBottom: "3rem" }}>
           Everything they don&apos;t teach you<br />at the big box gym.
         </h2>
@@ -130,7 +130,7 @@ export default function Home() {
             <div key={item.title} style={{ padding: "1.5rem", background: "transparent", borderRadius: "10px" }}>
               <div style={{ fontSize: "1.5rem", marginBottom: "0.75rem" }}>{item.icon}</div>
               <h3 style={{ fontWeight: 700, fontSize: "1rem", color: "#fff", marginBottom: "0.5rem" }}>{item.title}</h3>
-              <p style={{ color: "#999", fontSize: "0.9375rem", lineHeight: 1.7, margin: 0 }}>{item.desc}</p>
+              <p style={{ color: "#e0e0e0", fontSize: "0.9375rem", lineHeight: 1.7, margin: 0 }}>{item.desc}</p>
             </div>
           ))}
         </div>
@@ -140,11 +140,11 @@ export default function Home() {
       <div style={{ height: "6px", background: "linear-gradient(90deg, #c00 0%, #ff6b6b 50%, #c00 100%)" }} />
       <div style={{ borderTop: "2px solid #0f0f0f", maxWidth: "720px", margin: "0 auto" }} />
       <section style={{ maxWidth: "720px", margin: "0 auto", padding: "6rem 2rem" }}>
-        <p style={{ fontSize: "0.8125rem", fontWeight: 600, letterSpacing: "0.12em", color: "#999", textTransform: "uppercase", marginBottom: "1rem" }}>The Curriculum</p>
+        <p style={{ fontSize: "0.8125rem", fontWeight: 600, letterSpacing: "0.12em", color: "#e0e0e0", textTransform: "uppercase", marginBottom: "1rem" }}>The Curriculum</p>
         <h2 style={{ fontSize: "clamp(1.75rem, 4vw, 2.5rem)", fontWeight: 800, letterSpacing: "-0.025em", marginBottom: "0.75rem" }}>
           7 modules. Real-world knowledge.
         </h2>
-        <p style={{ color: "#999", fontSize: "1.0625rem", marginBottom: "3rem", maxWidth: "480px" }}>
+        <p style={{ color: "#e0e0e0", fontSize: "1.0625rem", marginBottom: "3rem", maxWidth: "480px" }}>
           Every module is built from experience — not theory. Work through it in an afternoon.
         </p>
         <div style={{ display: "flex", flexDirection: "column" }}>
@@ -154,14 +154,14 @@ export default function Home() {
                 onClick={() => setOpenModule(openModule === mod.num ? null : mod.num)}
                 style={{ width: "100%", display: "flex", alignItems: "center", gap: "1.25rem", padding: "1.375rem 0", background: "none", border: "none", cursor: "pointer", textAlign: "left" }}
               >
-                <span style={{ color: "#bbb", fontWeight: 500, fontSize: "0.8125rem", fontFamily: "monospace", minWidth: "2rem" }}>{mod.num}</span>
+                <span style={{ color: "#e0e0e0", fontWeight: 500, fontSize: "0.8125rem", fontFamily: "monospace", minWidth: "2rem" }}>{mod.num}</span>
                 <span style={{ fontWeight: 600, color: "#fff", flex: 1, fontSize: "1.0625rem" }}>{mod.title}</span>
-                <span style={{ color: "#bbb", fontSize: "0.875rem", flexShrink: 0, display: "inline-block", transition: "transform 0.2s", transform: openModule === mod.num ? "rotate(180deg)" : "none" }}>▾</span>
+                <span style={{ color: "#e0e0e0", fontSize: "0.875rem", flexShrink: 0, display: "inline-block", transition: "transform 0.2s", transform: openModule === mod.num ? "rotate(180deg)" : "none" }}>▾</span>
               </button>
               {openModule === mod.num && (
                 <ul style={{ padding: "0 0 1.5rem 3.25rem", margin: 0, listStyle: "none" }}>
                   {mod.points.map((p) => (
-                    <li key={p} style={{ color: "#999", fontSize: "0.9375rem", lineHeight: 1.8, display: "flex", gap: "0.625rem" }}>
+                    <li key={p} style={{ color: "#e0e0e0", fontSize: "0.9375rem", lineHeight: 1.8, display: "flex", gap: "0.625rem" }}>
                       <span style={{ color: "#c00", flexShrink: 0 }}>—</span>{p}
                     </li>
                   ))}
@@ -177,11 +177,11 @@ export default function Home() {
       <div style={{ height: "6px", background: "linear-gradient(90deg, #c00 0%, #ff6b6b 50%, #c00 100%)" }} />
       <section id="checklist" style={{ background: "transparent", padding: "5rem 2rem" }}>
         <div style={{ maxWidth: "480px", margin: "0 auto" }}>
-          <p style={{ fontSize: "0.8125rem", fontWeight: 600, letterSpacing: "0.12em", color: "#999", textTransform: "uppercase", marginBottom: "1rem" }}>Free Download</p>
+          <p style={{ fontSize: "0.8125rem", fontWeight: 600, letterSpacing: "0.12em", color: "#e0e0e0", textTransform: "uppercase", marginBottom: "1rem" }}>Free Download</p>
           <h2 style={{ fontSize: "clamp(1.5rem, 4vw, 2.25rem)", fontWeight: 800, letterSpacing: "-0.025em", marginBottom: "0.75rem" }}>
             The Gym Startup Checklist
           </h2>
-          <p style={{ color: "#999", fontSize: "1rem", marginBottom: "2rem" }}>
+          <p style={{ color: "#e0e0e0", fontSize: "1rem", marginBottom: "2rem" }}>
             25 things every trainer must know before opening their own facility. No fluff.
           </p>
           {submitted ? (
@@ -207,7 +207,7 @@ export default function Home() {
       {/* INSTRUCTORS */}
       <div style={{ height: "6px", background: "linear-gradient(90deg, #c00 0%, #ff6b6b 50%, #c00 100%)" }} />
       <section style={{ maxWidth: "720px", margin: "0 auto", padding: "6rem 2rem" }}>
-        <p style={{ fontSize: "0.8125rem", fontWeight: 600, letterSpacing: "0.12em", color: "#999", textTransform: "uppercase", marginBottom: "1rem" }}>Your Instructors</p>
+        <p style={{ fontSize: "0.8125rem", fontWeight: 600, letterSpacing: "0.12em", color: "#e0e0e0", textTransform: "uppercase", marginBottom: "1rem" }}>Your Instructors</p>
         <h2 style={{ fontSize: "clamp(1.75rem, 4vw, 2.5rem)", fontWeight: 800, letterSpacing: "-0.025em", marginBottom: "3rem" }}>
           Built by people who&apos;ve done it.
         </h2>
@@ -252,7 +252,7 @@ export default function Home() {
       <div style={{ height: "6px", background: "linear-gradient(90deg, #c00 0%, #ff6b6b 50%, #c00 100%)" }} />
       <section style={{ background: "transparent", padding: "5rem 2rem" }}>
         <div style={{ maxWidth: "720px", margin: "0 auto" }}>
-          <p style={{ fontSize: "0.8125rem", fontWeight: 600, letterSpacing: "0.12em", color: "#999", textTransform: "uppercase", marginBottom: "1rem" }}>FAQ</p>
+          <p style={{ fontSize: "0.8125rem", fontWeight: 600, letterSpacing: "0.12em", color: "#e0e0e0", textTransform: "uppercase", marginBottom: "1rem" }}>FAQ</p>
           <h2 style={{ fontSize: "clamp(1.75rem, 4vw, 2.5rem)", fontWeight: 800, letterSpacing: "-0.025em", marginBottom: "3rem" }}>
             Common questions.
           </h2>
@@ -269,20 +269,20 @@ export default function Home() {
       <section id="enroll" style={{ maxWidth: "720px", margin: "0 auto", padding: "6rem 2rem" }}>
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: "3rem", alignItems: "center" }}>
           <div>
-            <p style={{ fontSize: "0.8125rem", fontWeight: 600, letterSpacing: "0.12em", color: "#999", textTransform: "uppercase", marginBottom: "1rem" }}>Enroll Today</p>
+            <p style={{ fontSize: "0.8125rem", fontWeight: 600, letterSpacing: "0.12em", color: "#e0e0e0", textTransform: "uppercase", marginBottom: "1rem" }}>Enroll Today</p>
             <h2 style={{ fontSize: "clamp(1.75rem, 4vw, 2.5rem)", fontWeight: 800, letterSpacing: "-0.025em", lineHeight: 1.15, marginBottom: "1.25rem" }}>
               Own your gym.<br />Keep everything you earn.
             </h2>
-            <p style={{ color: "#999", fontSize: "1rem", lineHeight: 1.75, marginBottom: 0 }}>
+            <p style={{ color: "#e0e0e0", fontSize: "1rem", lineHeight: 1.75, marginBottom: 0 }}>
               One-time payment. Lifetime access. Built by two gym owners who figured it out the hard way so you don&apos;t have to.
             </p>
           </div>
           <div style={{ background: "transparent", borderRadius: "12px", padding: "2.25rem" }}>
-            <p style={{ color: "#999", fontSize: "0.8125rem", fontWeight: 500, marginBottom: "0.375rem" }}>Full course access</p>
+            <p style={{ color: "#e0e0e0", fontSize: "0.8125rem", fontWeight: 500, marginBottom: "0.375rem" }}>Full course access</p>
             <p style={{ fontSize: "3rem", fontWeight: 800, letterSpacing: "-0.04em", color: "#fff", lineHeight: 1, marginBottom: "1.75rem" }}>$197</p>
             <ul style={{ listStyle: "none", padding: 0, margin: "0 0 2rem" }}>
               {["7 complete modules", "Written curriculum & resources", "Free Gym Startup Checklist", "Lifetime access"].map((item) => (
-                <li key={item} style={{ color: "#ccc", fontSize: "0.9375rem", lineHeight: 2, display: "flex", gap: "0.625rem", alignItems: "center" }}>
+                <li key={item} style={{ color: "#e8e8e8", fontSize: "0.9375rem", lineHeight: 2, display: "flex", gap: "0.625rem", alignItems: "center" }}>
                   <span style={{ color: "#c00", fontSize: "0.75rem" }}>✓</span>{item}
                 </li>
               ))}
@@ -290,14 +290,14 @@ export default function Home() {
             <a href="#" style={{ display: "block", background: "#0f0f0f", color: "#fff", fontWeight: 700, padding: "1rem", borderRadius: "8px", fontSize: "1rem", textAlign: "center", letterSpacing: "-0.01em" }}>
               Enroll for $197
             </a>
-            <p style={{ color: "#bbb", fontSize: "0.8125rem", textAlign: "center", marginTop: "0.875rem" }}>Secure checkout · Instant access</p>
+            <p style={{ color: "#e0e0e0", fontSize: "0.8125rem", textAlign: "center", marginTop: "0.875rem" }}>Secure checkout · Instant access</p>
           </div>
         </div>
       </section>
 
       {/* FOOTER */}
       <footer style={{ borderTop: "1px solid #ebebeb", padding: "2.5rem 2rem", textAlign: "center" }}>
-        <p style={{ color: "#999", fontSize: "0.875rem" }}>
+        <p style={{ color: "#e0e0e0", fontSize: "0.875rem" }}>
           © {new Date().getFullYear()} MyGym Startup. All rights reserved.
         </p>
       </footer>
