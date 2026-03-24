@@ -207,29 +207,37 @@ export default function Home() {
         <h2 style={{ fontSize: "clamp(1.75rem, 4vw, 2.5rem)", fontWeight: 800, letterSpacing: "-0.025em", marginBottom: "3rem" }}>
           Built by people who&apos;ve done it.
         </h2>
-        <div style={{ display: "flex", flexDirection: "column", gap: "2.5rem" }}>
+        <div style={{ display: "flex", flexDirection: "column", gap: "3rem" }}>
           {[
             {
+              first: "Julian",
               name: "Julian Brown",
               photo: "/julian-brown.png",
-              credentials: ["2021 AAU Mr. Universe — Classic Physique", "Pro Natural Bodybuilder", "Former D1 Baseball Player", "15+ Years Personal Training"],
+              credentials: ["Co-Owner of The Yard Fitness", "Certified Personal Trainer", "Nutrition Fitness Specialist", "2021 AAU Mr. Universe", "16+ Years Experience"],
             },
             {
+              first: "Dave",
               name: "David Reuter",
               photo: "/dave-reuter.png",
-              credentials: ["Former D1 Wrestler & HS Wrestling Coach", "Competitive Bodybuilder", "15+ Years Fitness Industry", "Co-owner, The Yard Fitness since 2010"],
+              credentials: ["Co-Owner of The Yard Fitness", "Certified Personal Trainer", "Former D1 Wrestler & HS Wrestling Coach", "Competitive Bodybuilder", "15+ Years Experience"],
             },
           ].map((i) => (
-            <div key={i.name} style={{ display: "flex", gap: "2rem", alignItems: "flex-start", background: "#f7f7f7", borderRadius: "12px", overflow: "hidden" }}>
-              <div style={{ flexShrink: 0, width: "180px", minHeight: "220px", position: "relative" }}>
+            <div key={i.name} style={{ display: "flex", gap: "0", alignItems: "stretch", borderRadius: "12px", overflow: "hidden", boxShadow: "0 2px 16px rgba(0,0,0,0.07)" }}>
+              {/* Photo */}
+              <div style={{ flexShrink: 0, width: "260px", minHeight: "320px", position: "relative" }}>
                 <Image src={i.photo} alt={i.name} fill style={{ objectFit: "cover", objectPosition: "top" }} />
               </div>
-              <div style={{ padding: "1.75rem 1.75rem 1.75rem 0" }}>
-                <h3 style={{ fontWeight: 800, fontSize: "1.1875rem", color: "#0f0f0f", marginBottom: "1.125rem", letterSpacing: "-0.01em" }}>{i.name}</h3>
-                <ul style={{ listStyle: "none", padding: 0, margin: 0 }}>
+              {/* Text */}
+              <div style={{ flex: 1, background: "#fff", padding: "2.5rem 2.5rem", display: "flex", flexDirection: "column", justifyContent: "center" }}>
+                {/* Barbell icon */}
+                <div style={{ fontSize: "1.75rem", marginBottom: "0.875rem", color: "#c00" }}>🏋️</div>
+                <h3 style={{ fontWeight: 900, fontSize: "1.625rem", color: "#0f0f0f", marginBottom: "1.25rem", letterSpacing: "-0.01em", textTransform: "uppercase" }}>
+                  About {i.first}
+                </h3>
+                <ul style={{ listStyle: "disc", paddingLeft: "1.25rem", margin: 0 }}>
                   {i.credentials.map((c) => (
-                    <li key={c} style={{ color: "#555", fontSize: "0.9375rem", lineHeight: 1.9, display: "flex", gap: "0.5rem" }}>
-                      <span style={{ color: "#c00", flexShrink: 0 }}>—</span>{c}
+                    <li key={c} style={{ color: "#333", fontSize: "1rem", lineHeight: 2 }}>
+                      {c}
                     </li>
                   ))}
                 </ul>
