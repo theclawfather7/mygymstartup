@@ -12,6 +12,24 @@ const modules = [
   { num: "07", title: "Supplement Promotion", points: ["Promoting supplements as a trainer", "Ethics, legality, and liability"] },
 ];
 
+function FaqItem({ q, a, R }: { q: string; a: string; R: string }) {
+  const [open, setOpen] = useState(false);
+  return (
+    <div style={{ background: "#1a1a1a", border: `1px solid ${open ? R : "#242424"}`, borderRadius: "6px", overflow: "hidden" }}>
+      <button onClick={() => setOpen(!open)}
+        style={{ width: "100%", display: "flex", alignItems: "center", gap: "1rem", padding: "1.25rem 1.5rem", background: "none", border: "none", cursor: "pointer", textAlign: "left" }}>
+        <span style={{ fontWeight: 700, color: "#f0f0f0", flex: 1, fontSize: "1.0625rem", lineHeight: 1.4 }}>{q}</span>
+        <span style={{ color: open ? R : "#555", fontSize: "1.25rem", flexShrink: 0, transform: open ? "rotate(45deg)" : "none", display: "inline-block", transition: "transform 0.2s" }}>+</span>
+      </button>
+      {open && (
+        <div style={{ padding: "0 1.5rem 1.5rem", background: "#141414" }}>
+          <p style={{ color: "#aaa", fontSize: "1rem", lineHeight: 1.8, margin: 0 }}>{a}</p>
+        </div>
+      )}
+    </div>
+  );
+}
+
 export default function Home() {
   const [email, setEmail] = useState("");
   const [submitted, setSubmitted] = useState(false);
@@ -161,6 +179,45 @@ export default function Home() {
                   </ul>
                 </div>
               </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* FAQ */}
+      <section style={{ background: "#111", borderTop: "1px solid #1a1a1a", padding: "6rem 2rem" }}>
+        <div style={{ maxWidth: "44rem", margin: "0 auto" }}>
+          <h2 style={{ fontSize: "clamp(2rem, 5vw, 2.75rem)", fontWeight: 900, marginBottom: "3rem", textAlign: "center", letterSpacing: "-0.02em" }}>
+            Common <span style={{ color: R }}>Questions</span>
+          </h2>
+          <div style={{ display: "flex", flexDirection: "column", gap: "0.625rem" }}>
+            {[
+              {
+                q: "Do I need a certification before taking this course?",
+                a: "No. This course is about the business side of owning a gym — finding a location, managing overhead, and acquiring clients. If you're already training clients (certified or not), you have everything you need to get value from this material.",
+              },
+              {
+                q: "I already work at a gym. Is this relevant to me?",
+                a: "Yes — that's exactly who this is for. If you're splitting revenue with a box gym and wondering what it would look like to keep everything you earn, this course walks you through exactly how to make that transition.",
+              },
+              {
+                q: "How long does the course take to complete?",
+                a: "The course is self-paced with lifetime access. Most people work through it in a weekend. The material is written to be actionable, not padded — you'll be done before you know it and already thinking about your next move.",
+              },
+              {
+                q: "Is this based on real experience or theory?",
+                a: "Real experience. Julian and Dave have been running The Yard Fitness in Gilbert, AZ since 2010. Everything in this course reflects decisions they've actually made — what worked, what didn't, and what they'd do differently.",
+              },
+              {
+                q: "What if I'm in a different market — not Arizona?",
+                a: "The principles apply everywhere. Location strategy, overhead management, equipment buying, and client acquisition work the same whether you're in Phoenix, Chicago, or Miami. The specifics of your market will vary; the framework doesn't.",
+              },
+              {
+                q: "What do I actually get when I buy?",
+                a: "Immediate access to the full course portal: 7 written modules covering every stage of opening and running your own training facility. You'll also receive the free Gym Startup Checklist. All content is accessible online — no downloads required.",
+              },
+            ].map((item, idx) => (
+              <FaqItem key={idx} q={item.q} a={item.a} R={R} />
             ))}
           </div>
         </div>
