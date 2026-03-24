@@ -1,6 +1,5 @@
 "use client";
 import { useState } from "react";
-import Image from "next/image";
 import EmailPopup from "./components/EmailPopup";
 
 const modules = [
@@ -207,23 +206,19 @@ export default function Home() {
         <h2 style={{ fontSize: "clamp(1.75rem, 4vw, 2.5rem)", fontWeight: 800, letterSpacing: "-0.025em", marginBottom: "3rem" }}>
           Built by people who&apos;ve done it.
         </h2>
-        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: "2rem" }}>
+        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: "1.5rem" }}>
           {[
             {
               name: "Julian Brown",
-              photo: "/julian-brown.png",
               credentials: ["2021 AAU Mr. Universe — Classic Physique", "Pro Natural Bodybuilder", "Former D1 Baseball Player", "15+ Years Personal Training"],
             },
             {
               name: "David Reuter",
-              photo: "/dave-reuter.png",
               credentials: ["Former D1 Wrestler & HS Wrestling Coach", "Competitive Bodybuilder", "15+ Years Fitness Industry", "Co-owner, The Yard Fitness since 2010"],
             },
           ].map((i) => (
-            <div key={i.name}>
-              <div style={{ borderRadius: "10px", overflow: "hidden", marginBottom: "1.25rem", background: "#f4f4f4" }}>
-                <Image src={i.photo} alt={i.name} width={400} height={400} style={{ width: "100%", height: "auto", display: "block", objectFit: "cover", objectPosition: "top" }} />
-              </div>
+            <div key={i.name} style={{ background: "#f7f7f7", borderRadius: "10px", padding: "2rem" }}>
+              <h3 style={{ fontWeight: 800, fontSize: "1.1875rem", color: "#0f0f0f", marginBottom: "1.25rem", letterSpacing: "-0.01em" }}>{i.name}</h3>
               <ul style={{ listStyle: "none", padding: 0, margin: 0 }}>
                 {i.credentials.map((c) => (
                   <li key={c} style={{ color: "#555", fontSize: "0.9375rem", lineHeight: 1.9, display: "flex", gap: "0.5rem" }}>
