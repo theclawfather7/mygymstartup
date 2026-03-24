@@ -6,10 +6,10 @@ import EmailPopup from "./components/EmailPopup";
 const modules = [
   { num: "01", title: "Foundations of a Successful Trainer", points: ["Characteristics of top earners", "Professionalism, reliability, and client trust", "Why consistency beats perfection"] },
   { num: "02", title: "Training Philosophy & Special Populations", points: ["Functional training, corrective exercise, conditioning & hypertrophy", "Working with elderly and special needs clients", "Identifying your target market"] },
-  { num: "03", title: "Business Models in Personal Training", points: ["Box gym vs. private studio vs. ownership", "Shared space and reduced overhead", "Location, rent, utilities, accessibility & parking"] },
-  { num: "04", title: "Startup Costs & Equipment Strategy", points: ["Starting small and scaling smart", "Avoid monthly equipment payments", "Buying used: Marketplace, Play It Again Sports, OfferUp"] },
-  { num: "05", title: "Overhead & Financial Awareness", points: ["True overhead: rent, utilities, insurance", "How overhead impacts pricing, profit, and stress"] },
-  { num: "06", title: "Getting Clients: Marketing & Pricing", points: ["Word-of-mouth and referral systems", "Social media, community exposure, targeted ads", "Pricing strategies for long-term income"] },
+  { num: "03", title: "Business Models in Personal Training", points: ["Box gym vs. private studio vs. ownership", "Renting space to other trainers as additional revenue", "Shared space and reduced overhead", "Location, rent, utilities, accessibility & parking"] },
+  { num: "04", title: "Startup Costs & Equipment Strategy", points: ["Setting a fixed equipment budget and sticking to it", "Avoid financing equipment — another monthly bill kills cash flow", "Buying used: Marketplace, Play It Again Sports, OfferUp"] },
+  { num: "05", title: "Overhead & Financial Awareness", points: ["Necessary vs. unnecessary expenses", "Insurance: $1M coverage, what it costs, what landlords require", "How overhead impacts pricing, profit, and stress"] },
+  { num: "06", title: "Getting Clients: Marketing & Pricing", points: ["Pricing balance: too high limits your market, too low and you work all day without paying bills", "Free marketing: social media, word-of-mouth, referrals", "Targeted ads and marketing on a limited budget"] },
   { num: "07", title: "Supplement Promotion", points: ["Promoting supplements as a trainer", "Ethics, legality, and liability"] },
 ];
 
@@ -107,7 +107,33 @@ export default function Home() {
         </div>
       </section>
 
+      {/* WHAT YOU GET */}
+      <div style={{ borderTop: "2px solid #0f0f0f", maxWidth: "720px", margin: "0 auto" }} />
+      <section style={{ maxWidth: "720px", margin: "0 auto", padding: "6rem 2rem" }}>
+        <p style={{ fontSize: "0.8125rem", fontWeight: 600, letterSpacing: "0.12em", color: "#999", textTransform: "uppercase", marginBottom: "1rem" }}>What You&apos;ll Learn</p>
+        <h2 style={{ fontSize: "clamp(1.75rem, 4vw, 2.5rem)", fontWeight: 800, letterSpacing: "-0.025em", marginBottom: "3rem" }}>
+          Everything they don&apos;t teach you<br />at the big box gym.
+        </h2>
+        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: "1.5rem" }}>
+          {[
+            { icon: "📍", title: "Find the right location", desc: "Location determines your rent, your utility costs, and your client pool. We'll show you what to look for — and what to avoid." },
+            { icon: "💸", title: "Limit your overhead", desc: "Know the difference between necessary and unnecessary expenses. Set an equipment budget and buy smart — used gear from Marketplace, Play It Again Sports, and OfferUp." },
+            { icon: "🏋️", title: "Rent space to other trainers", desc: "Having other trainers rent space from you is one of the most effective ways to reduce your overhead and build passive income from day one." },
+            { icon: "🛡️", title: "Get the right insurance", desc: "$1M liability coverage typically costs around $150/month. We'll walk you through what you need, what landlords require, and how to find it." },
+            { icon: "💰", title: "Price yourself correctly", desc: "Too high and you limit your market. Too low and you're working all day without paying your bills. Learn how to find the balance that actually works." },
+            { icon: "📣", title: "Acquire clients on any budget", desc: "Free strategies like social media and referrals, plus how to run targeted ads when you're ready to scale. Build a client base without a big marketing budget." },
+          ].map((item) => (
+            <div key={item.title} style={{ padding: "1.5rem", background: "#f7f7f7", borderRadius: "10px" }}>
+              <div style={{ fontSize: "1.5rem", marginBottom: "0.75rem" }}>{item.icon}</div>
+              <h3 style={{ fontWeight: 700, fontSize: "1rem", color: "#0f0f0f", marginBottom: "0.5rem" }}>{item.title}</h3>
+              <p style={{ color: "#666", fontSize: "0.9375rem", lineHeight: 1.7, margin: 0 }}>{item.desc}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
       {/* WHAT YOU'LL LEARN */}
+      <div style={{ height: "6px", background: "linear-gradient(90deg, #c00 0%, #ff6b6b 50%, #c00 100%)" }} />
       <div style={{ borderTop: "2px solid #0f0f0f", maxWidth: "720px", margin: "0 auto" }} />
       <section style={{ maxWidth: "720px", margin: "0 auto", padding: "6rem 2rem" }}>
         <p style={{ fontSize: "0.8125rem", fontWeight: 600, letterSpacing: "0.12em", color: "#999", textTransform: "uppercase", marginBottom: "1rem" }}>The Curriculum</p>
