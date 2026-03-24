@@ -191,7 +191,7 @@ export default function Home() {
             Common <span style={{ color: R }}>Questions</span>
           </h2>
           <div style={{ display: "flex", flexDirection: "column", gap: "0.625rem" }}>
-            [
+            {[
               {
                 q: "Do I need a certification before taking this course?",
                 a: "No — but certifications are helpful when it comes to obtaining liability insurance. They also help you look knowledgeable and demonstrate due diligence in the event of a legal situation. We recommend getting certified if you haven't already.",
