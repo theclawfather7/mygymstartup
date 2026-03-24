@@ -222,20 +222,18 @@ export default function Home() {
               credentials: ["Co-Owner of The Yard Fitness", "Certified Personal Trainer", "Former D1 Wrestler & HS Wrestling Coach", "Competitive Bodybuilder", "15+ Years Experience"],
             },
           ].map((i) => (
-            <div key={i.name} style={{ display: "flex", gap: "2rem", alignItems: "flex-start", background: "#f7f7f7", borderRadius: "12px", padding: "2rem" }}>
-              {/* Photo — natural size, no crop */}
-              <div style={{ flexShrink: 0 }}>
-                <Image src={i.photo} alt={i.name} width={200} height={260} style={{ display: "block", borderRadius: "8px", objectFit: "cover", objectPosition: "top", width: "200px", height: "260px" }} />
-              </div>
+            <div key={i.name} style={{ display: "flex", flexWrap: "wrap", gap: "1.75rem", alignItems: "flex-start", background: "#f7f7f7", borderRadius: "12px", padding: "1.75rem" }}>
+              {/* Photo */}
+              <Image src={i.photo} alt={i.name} width={180} height={240} style={{ display: "block", borderRadius: "8px", objectFit: "cover", objectPosition: "top", width: "clamp(120px, 25%, 180px)", height: "auto", flexShrink: 0 }} />
               {/* Text */}
-              <div style={{ flex: 1 }}>
-                <div style={{ fontSize: "1.375rem", marginBottom: "0.5rem" }}>🏋️</div>
-                <h3 style={{ fontWeight: 900, fontSize: "1rem", color: "#0f0f0f", marginBottom: "1rem", letterSpacing: "0.08em", textTransform: "uppercase" }}>
+              <div style={{ flex: "1 1 200px", minWidth: 0 }}>
+                <div style={{ fontSize: "1.25rem", marginBottom: "0.5rem" }}>🏋️</div>
+                <h3 style={{ fontWeight: 900, fontSize: "0.9375rem", color: "#0f0f0f", marginBottom: "0.875rem", letterSpacing: "0.08em", textTransform: "uppercase" }}>
                   About {i.first}
                 </h3>
                 <ul style={{ listStyle: "none", padding: 0, margin: 0 }}>
                   {i.credentials.map((c) => (
-                    <li key={c} style={{ color: "#333", fontSize: "0.9375rem", lineHeight: 2.1, whiteSpace: "nowrap" }}>
+                    <li key={c} style={{ color: "#333", fontSize: "0.9375rem", lineHeight: 2 }}>
                       • {c}
                     </li>
                   ))}
