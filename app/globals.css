@@ -1,40 +1,18 @@
 @import "tailwindcss";
 
-:root {
-  --red: #cc0000;
-  --red-bright: #ff1a1a;
-  --black: #0a0a0a;
-  --dark: #111111;
-  --yellow: #f5c500;
-  --white: #f0f0f0;
-}
-
 html {
   scroll-behavior: smooth;
 }
 
 body {
-  background: #0a0a0a;
-  color: #f0f0f0;
-  font-family: 'Inter', sans-serif;
-  font-size: 18px;
-  line-height: 1.75;
+  background: #ffffff;
+  color: #0f0f0f;
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 17px;
+  line-height: 1.7;
   -webkit-font-smoothing: antialiased;
 }
 
-/* Graffiti-inspired text effect */
-.yard-title {
-  text-shadow: 4px 4px 0px #000, -2px -2px 0px #000, 2px -2px 0px #000, -2px 2px 0px #000;
-}
-
-.red-glow {
-  text-shadow: 0 0 30px rgba(204,0,0,0.6), 0 0 60px rgba(204,0,0,0.3);
-}
-
-details > summary::-webkit-details-marker {
-  display: none;
-}
-
-details[open] summary .chevron {
-  transform: rotate(180deg);
+* {
+  box-sizing: border-box;
 }

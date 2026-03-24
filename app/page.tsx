@@ -1,5 +1,6 @@
 "use client";
 import { useState } from "react";
+import Image from "next/image";
 import EmailPopup from "./components/EmailPopup";
 
 const modules = [
@@ -12,19 +13,46 @@ const modules = [
   { num: "07", title: "Supplement Promotion", points: ["Promoting supplements as a trainer", "Ethics, legality, and liability"] },
 ];
 
-function FaqItem({ q, a, R }: { q: string; a: string; R: string }) {
+const faqs = [
+  {
+    q: "Do I need a certification before taking this course?",
+    a: "No — but certifications are helpful when it comes to obtaining liability insurance. They also help you look knowledgeable and demonstrate due diligence in the event of a legal situation. We recommend getting certified if you haven't already.",
+  },
+  {
+    q: "I already work at a gym. Is this relevant to me?",
+    a: "If you work at a gym — this is exactly for you. Unless you're already running your own facility, this course was built with you in mind.",
+  },
+  {
+    q: "How long does the course take to complete?",
+    a: "The course as a whole should only take a few hours to complete. It's designed to be direct and actionable. You can finish it in a single sitting or work through it module by module at your own pace.",
+  },
+  {
+    q: "Is this based on real experience or theory?",
+    a: "It's based on the real experience of two independent trainers who opened their own gym in 2010. This is their model — what they actually did, what worked, and what they'd tell themselves before they started.",
+  },
+  {
+    q: "What if I'm in a different market?",
+    a: "As long as you're in the gym industry, this is the right market. The fundamentals of location, overhead, and client acquisition apply whether you're opening in Phoenix, New York, or anywhere in between.",
+  },
+  {
+    q: "What do I actually get when I buy?",
+    a: "A fast-track path of knowledge — what to do and what not to do when opening a gym. Built from 15+ years of real ownership, compressed into a course you can finish in an afternoon.",
+  },
+];
+
+function FaqItem({ q, a }: { q: string; a: string }) {
   const [open, setOpen] = useState(false);
   return (
-    <div style={{ background: "#1a1a1a", border: `1px solid ${open ? R : "#242424"}`, borderRadius: "6px", overflow: "hidden" }}>
-      <button onClick={() => setOpen(!open)}
-        style={{ width: "100%", display: "flex", alignItems: "center", gap: "1rem", padding: "1.25rem 1.5rem", background: "none", border: "none", cursor: "pointer", textAlign: "left" }}>
-        <span style={{ fontWeight: 700, color: "#f0f0f0", flex: 1, fontSize: "1.0625rem", lineHeight: 1.4 }}>{q}</span>
-        <span style={{ color: open ? R : "#555", fontSize: "1.25rem", flexShrink: 0, transform: open ? "rotate(45deg)" : "none", display: "inline-block", transition: "transform 0.2s" }}>+</span>
+    <div style={{ borderBottom: "1px solid #e8e8e8" }}>
+      <button
+        onClick={() => setOpen(!open)}
+        style={{ width: "100%", display: "flex", justifyContent: "space-between", alignItems: "center", gap: "1.5rem", padding: "1.5rem 0", background: "none", border: "none", cursor: "pointer", textAlign: "left" }}
+      >
+        <span style={{ fontWeight: 600, fontSize: "1.0625rem", color: "#0f0f0f", lineHeight: 1.4 }}>{q}</span>
+        <span style={{ color: "#999", fontSize: "1.25rem", flexShrink: 0, transition: "transform 0.2s", display: "inline-block", transform: open ? "rotate(45deg)" : "none" }}>+</span>
       </button>
       {open && (
-        <div style={{ padding: "0 1.5rem 1.5rem", background: "#141414" }}>
-          <p style={{ color: "#aaa", fontSize: "1rem", lineHeight: 1.8, margin: 0 }}>{a}</p>
-        </div>
+        <p style={{ color: "#555", fontSize: "1rem", lineHeight: 1.8, paddingBottom: "1.5rem", margin: 0 }}>{a}</p>
       )}
     </div>
   );
@@ -44,213 +72,196 @@ export default function Home() {
     setLoading(false);
   };
 
-  const R = "#cc0000";
-
   return (
-    <main style={{ background: "#0a0a0a", color: "#f0f0f0", fontFamily: "Inter, sans-serif" }}>
+    <main style={{ background: "#fff", color: "#0f0f0f" }}>
       <EmailPopup />
 
       {/* NAV */}
-      <nav style={{ background: "rgba(10,10,10,0.97)", borderBottom: `2px solid ${R}`, position: "fixed", top: 0, width: "100%", zIndex: 50, padding: "1.1rem 2rem", display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-        <span style={{ fontWeight: 900, fontSize: "1.25rem", letterSpacing: "-0.02em" }}>
-          MY<span style={{ color: R }}>GYM</span> STARTUP
+      <nav style={{ position: "fixed", top: 0, width: "100%", zIndex: 50, background: "rgba(255,255,255,0.95)", backdropFilter: "blur(10px)", borderBottom: "1px solid #ebebeb", padding: "1rem 2rem", display: "flex", justifyContent: "space-between", alignItems: "center" }}>
+        <span style={{ fontWeight: 800, fontSize: "1.0625rem", letterSpacing: "-0.01em", color: "#0f0f0f" }}>
+          MyGym<span style={{ color: "#c00" }}>Startup</span>
         </span>
-        <a href="#enroll" style={{ background: R, color: "#fff", fontWeight: 700, padding: "0.6rem 1.25rem", borderRadius: "4px", fontSize: "0.8rem", textTransform: "uppercase", letterSpacing: "0.04em", whiteSpace: "nowrap" }}>
-          Enroll $197
+        <a href="#enroll" style={{ background: "#0f0f0f", color: "#fff", fontWeight: 600, padding: "0.55rem 1.25rem", borderRadius: "6px", fontSize: "0.875rem", letterSpacing: "0.01em" }}>
+          Enroll — $197
         </a>
       </nav>
 
       {/* HERO */}
-      <section style={{
-        minHeight: "100vh", display: "flex", flexDirection: "column", alignItems: "center",
-        justifyContent: "center", textAlign: "center", padding: "8rem 2rem 5rem",
-        background: "linear-gradient(160deg, #0a0a0a 0%, #1a0000 50%, #0a0a0a 100%)",
-        position: "relative"
-      }}>
-        <div style={{ position: "absolute", inset: 0, background: "radial-gradient(ellipse at 50% 40%, rgba(204,0,0,0.1) 0%, transparent 70%)" }} />
-        <div style={{ position: "relative", zIndex: 1, maxWidth: "48rem", margin: "0 auto" }}>
-          <p style={{ color: R, fontWeight: 700, fontSize: "0.85rem", letterSpacing: "0.25em", textTransform: "uppercase", marginBottom: "1.5rem" }}>
-            For Personal Trainers &amp; Fitness Coaches
-          </p>
-          <h1 style={{ fontSize: "clamp(3rem, 9vw, 5.5rem)", fontWeight: 900, lineHeight: 1.05, marginBottom: "1.5rem", letterSpacing: "-0.03em" }}>
-            Stop Training<br />
-            <span style={{ color: R }}>Other People&apos;s</span> Members.
-          </h1>
-          <p style={{ color: "#c0c0c0", fontSize: "1.25rem", lineHeight: 1.8, marginBottom: "2.75rem", maxWidth: "38rem", margin: "0 auto 2.75rem" }}>
-            Open your own gym — less overhead, more clients, built to last.
-            From two gym owners with 30+ years of combined experience.
-          </p>
-          <div style={{ display: "flex", gap: "1rem", justifyContent: "center", flexWrap: "wrap" }}>
-            <a href="#enroll" style={{ background: R, color: "#fff", fontWeight: 800, padding: "1.1rem 2.75rem", borderRadius: "4px", fontSize: "1.125rem", textTransform: "uppercase", letterSpacing: "0.06em" }}>
-              Enroll — $197
-            </a>
-            <a href="#checklist" style={{ border: "2px solid #555", color: "#e0e0e0", fontWeight: 700, padding: "1.1rem 2.75rem", borderRadius: "4px", fontSize: "1.125rem", textTransform: "uppercase", letterSpacing: "0.06em" }}>
-              Free Checklist
-            </a>
-          </div>
+      <section style={{ paddingTop: "7rem", paddingBottom: "6rem", maxWidth: "720px", margin: "0 auto", padding: "8rem 2rem 6rem" }}>
+        <p style={{ fontSize: "0.8125rem", fontWeight: 600, letterSpacing: "0.12em", color: "#c00", textTransform: "uppercase", marginBottom: "1.5rem" }}>
+          For Personal Trainers &amp; Fitness Coaches
+        </p>
+        <h1 style={{ fontSize: "clamp(2.5rem, 6vw, 4rem)", fontWeight: 800, lineHeight: 1.1, letterSpacing: "-0.03em", color: "#0f0f0f", marginBottom: "1.75rem" }}>
+          Stop training other<br />people&apos;s members.
+        </h1>
+        <p style={{ fontSize: "1.1875rem", color: "#444", lineHeight: 1.75, maxWidth: "540px", marginBottom: "2.5rem" }}>
+          A practical course for fitness professionals who are ready to open their own gym — built by two owners with 30+ years of combined experience and 15 years of running a successful private facility.
+        </p>
+        <div style={{ display: "flex", gap: "0.875rem", flexWrap: "wrap" }}>
+          <a href="#enroll" style={{ background: "#0f0f0f", color: "#fff", fontWeight: 700, padding: "0.9rem 2rem", borderRadius: "8px", fontSize: "1rem" }}>
+            Enroll for $197
+          </a>
+          <a href="#checklist" style={{ background: "#f4f4f4", color: "#0f0f0f", fontWeight: 600, padding: "0.9rem 2rem", borderRadius: "8px", fontSize: "1rem" }}>
+            Free Checklist
+          </a>
+        </div>
+      </section>
+
+      {/* DIVIDER */}
+      <div style={{ height: "1px", background: "#ebebeb", maxWidth: "720px", margin: "0 auto" }} />
+
+      {/* WHAT YOU'LL LEARN */}
+      <section style={{ maxWidth: "720px", margin: "0 auto", padding: "6rem 2rem" }}>
+        <p style={{ fontSize: "0.8125rem", fontWeight: 600, letterSpacing: "0.12em", color: "#999", textTransform: "uppercase", marginBottom: "1rem" }}>The Curriculum</p>
+        <h2 style={{ fontSize: "clamp(1.75rem, 4vw, 2.5rem)", fontWeight: 800, letterSpacing: "-0.025em", marginBottom: "0.75rem" }}>
+          7 modules. Real-world knowledge.
+        </h2>
+        <p style={{ color: "#666", fontSize: "1.0625rem", marginBottom: "3rem", maxWidth: "480px" }}>
+          Every module is built from experience — not theory. Work through it in an afternoon.
+        </p>
+        <div style={{ display: "flex", flexDirection: "column" }}>
+          {modules.map((mod) => (
+            <div key={mod.num} style={{ borderTop: "1px solid #ebebeb" }}>
+              <button
+                onClick={() => setOpenModule(openModule === mod.num ? null : mod.num)}
+                style={{ width: "100%", display: "flex", alignItems: "center", gap: "1.25rem", padding: "1.375rem 0", background: "none", border: "none", cursor: "pointer", textAlign: "left" }}
+              >
+                <span style={{ color: "#bbb", fontWeight: 500, fontSize: "0.8125rem", fontFamily: "monospace", minWidth: "2rem" }}>{mod.num}</span>
+                <span style={{ fontWeight: 600, color: "#0f0f0f", flex: 1, fontSize: "1.0625rem" }}>{mod.title}</span>
+                <span style={{ color: "#bbb", fontSize: "0.875rem", flexShrink: 0, display: "inline-block", transition: "transform 0.2s", transform: openModule === mod.num ? "rotate(180deg)" : "none" }}>▾</span>
+              </button>
+              {openModule === mod.num && (
+                <ul style={{ padding: "0 0 1.5rem 3.25rem", margin: 0, listStyle: "none" }}>
+                  {mod.points.map((p) => (
+                    <li key={p} style={{ color: "#666", fontSize: "0.9375rem", lineHeight: 1.8, display: "flex", gap: "0.625rem" }}>
+                      <span style={{ color: "#c00", flexShrink: 0 }}>—</span>{p}
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </div>
+          ))}
+          <div style={{ borderTop: "1px solid #ebebeb" }} />
         </div>
       </section>
 
       {/* FREE CHECKLIST */}
-      <section id="checklist" style={{ background: "#111", borderTop: `2px solid ${R}`, borderBottom: `2px solid ${R}`, padding: "5rem 2rem", textAlign: "center" }}>
-        <div style={{ maxWidth: "38rem", margin: "0 auto" }}>
-          <h2 style={{ fontSize: "2rem", fontWeight: 900, marginBottom: "0.75rem" }}>Free: The Gym Startup Checklist</h2>
-          <p style={{ color: "#999", fontSize: "1.125rem", marginBottom: "2rem", lineHeight: 1.7 }}>
-            25 things every trainer must know before opening their own facility.
+      <section id="checklist" style={{ background: "#f7f7f7", padding: "5rem 2rem" }}>
+        <div style={{ maxWidth: "480px", margin: "0 auto" }}>
+          <p style={{ fontSize: "0.8125rem", fontWeight: 600, letterSpacing: "0.12em", color: "#999", textTransform: "uppercase", marginBottom: "1rem" }}>Free Download</p>
+          <h2 style={{ fontSize: "clamp(1.5rem, 4vw, 2.25rem)", fontWeight: 800, letterSpacing: "-0.025em", marginBottom: "0.75rem" }}>
+            The Gym Startup Checklist
+          </h2>
+          <p style={{ color: "#666", fontSize: "1rem", marginBottom: "2rem" }}>
+            25 things every trainer must know before opening their own facility. No fluff.
           </p>
           {submitted ? (
-            <div style={{ background: "#1a1a1a", border: `2px solid ${R}`, borderRadius: "6px", padding: "1.5rem", fontWeight: 700, color: R, fontSize: "1.125rem" }}>
-              ✅ Check your email!
+            <div style={{ background: "#fff", border: "1px solid #e0e0e0", borderRadius: "8px", padding: "1.5rem", color: "#0f0f0f", fontWeight: 600, fontSize: "1rem" }}>
+              ✓ Check your email — it&apos;s on its way.
             </div>
           ) : (
-            <form onSubmit={handleSubmit} style={{ display: "flex", gap: "0.75rem", flexWrap: "wrap" }}>
+            <form onSubmit={handleSubmit} style={{ display: "flex", gap: "0.625rem", flexWrap: "wrap" }}>
               <input
                 type="email" required value={email} onChange={(e) => setEmail(e.target.value)}
                 placeholder="Your email address"
-                style={{ flex: 1, minWidth: "220px", background: "#1a1a1a", border: "1px solid #444", borderRadius: "4px", padding: "1rem 1.25rem", color: "#f0f0f0", fontSize: "1.0625rem", outline: "none" }}
+                style={{ flex: 1, minWidth: "220px", background: "#fff", border: "1px solid #ddd", borderRadius: "8px", padding: "0.875rem 1.125rem", color: "#0f0f0f", fontSize: "1rem", outline: "none" }}
               />
               <button type="submit" disabled={loading}
-                style={{ background: R, color: "#fff", fontWeight: 800, padding: "1rem 2rem", borderRadius: "4px", textTransform: "uppercase", letterSpacing: "0.06em", fontSize: "0.9375rem", cursor: "pointer", opacity: loading ? 0.6 : 1, border: "none" }}>
-                {loading ? "..." : "Send It Free"}
+                style={{ background: "#0f0f0f", color: "#fff", fontWeight: 600, padding: "0.875rem 1.5rem", borderRadius: "8px", fontSize: "0.9375rem", cursor: "pointer", opacity: loading ? 0.6 : 1, border: "none", whiteSpace: "nowrap" }}>
+                {loading ? "Sending…" : "Send it free"}
               </button>
             </form>
           )}
         </div>
       </section>
 
-      {/* MODULES */}
-      <section id="curriculum" style={{ background: "#0a0a0a", padding: "6rem 2rem" }}>
-        <div style={{ maxWidth: "44rem", margin: "0 auto" }}>
-          <h2 style={{ fontSize: "clamp(2rem, 5vw, 2.75rem)", fontWeight: 900, marginBottom: "3rem", textAlign: "center", letterSpacing: "-0.02em" }}>
-            7 Modules. <span style={{ color: R }}>Zero Fluff.</span>
-          </h2>
-          <div style={{ display: "flex", flexDirection: "column", gap: "0.625rem" }}>
-            {modules.map((mod) => (
-              <div key={mod.num} style={{ background: "#111", border: `1px solid ${openModule === mod.num ? R : "#242424"}`, borderRadius: "6px", overflow: "hidden" }}>
-                <button onClick={() => setOpenModule(openModule === mod.num ? null : mod.num)}
-                  style={{ width: "100%", display: "flex", alignItems: "center", gap: "1.25rem", padding: "1.25rem 1.5rem", background: "none", border: "none", cursor: "pointer", textAlign: "left" }}>
-                  <span style={{ color: R, fontWeight: 900, fontSize: "0.875rem", fontFamily: "monospace", minWidth: "2rem" }}>{mod.num}</span>
-                  <span style={{ fontWeight: 700, color: "#f0f0f0", flex: 1, fontSize: "1.0625rem" }}>{mod.title}</span>
-                  <span style={{ color: "#555", fontSize: "0.75rem", transform: openModule === mod.num ? "rotate(180deg)" : "none", display: "inline-block", transition: "transform 0.2s" }}>▼</span>
-                </button>
-                {openModule === mod.num && (
-                  <ul style={{ padding: "0.25rem 1.5rem 1.5rem 4.25rem", background: "#0d0d0d", listStyle: "none", margin: 0 }}>
-                    {mod.points.map((p) => (
-                      <li key={p} style={{ color: "#aaa", fontSize: "1rem", lineHeight: 1.8, display: "flex", gap: "0.625rem" }}>
-                        <span style={{ color: R, flexShrink: 0 }}>—</span>{p}
-                      </li>
-                    ))}
-                  </ul>
-                )}
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* INSTRUCTORS */}
-      <section style={{ background: "#111", borderTop: "1px solid #1a1a1a", padding: "6rem 2rem" }}>
-        <div style={{ maxWidth: "44rem", margin: "0 auto", textAlign: "center" }}>
-          <h2 style={{ fontSize: "clamp(2rem, 5vw, 2.75rem)", fontWeight: 900, marginBottom: "3rem", letterSpacing: "-0.02em" }}>
-            Built by People Who&apos;ve <span style={{ color: R }}>Done It.</span>
-          </h2>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(270px, 1fr))", gap: "1.25rem", textAlign: "left" }}>
-            {[
-              {
-                name: "Julian Brown",
-                photo: "/julian-brown.png",
-                credentials: ["2021 AAU Mr. Universe — Classic Physique", "Pro Natural Bodybuilder", "Former D1 Baseball Player", "15+ Years Personal Training"],
-              },
-              {
-                name: "David Reuter",
-                photo: "/dave-reuter.png",
-                credentials: ["Former D1 Wrestler & HS Wrestling Coach", "Competitive Bodybuilder", "15+ Years Fitness Industry", "Co-owner since 2010"],
-              },
-            ].map((i) => (
-              <div key={i.name} style={{ background: "#1a1a1a", border: "1px solid #2a2a2a", borderRadius: "8px", overflow: "hidden" }}>
-                <img src={i.photo} alt={i.name} style={{ width: "100%", aspectRatio: "1/1", objectFit: "cover", objectPosition: "top", display: "block" }} />
-                <div style={{ padding: "1.5rem" }}>
-                  <ul style={{ listStyle: "none", padding: 0, margin: 0 }}>
-                    {i.credentials.map((c) => (
-                      <li key={c} style={{ color: "#aaa", fontSize: "1rem", lineHeight: 2, display: "flex", gap: "0.625rem" }}>
-                        <span style={{ color: R, flexShrink: 0 }}>▸</span>{c}
-                      </li>
-                    ))}
-                  </ul>
-                </div>
+      <section style={{ maxWidth: "720px", margin: "0 auto", padding: "6rem 2rem" }}>
+        <p style={{ fontSize: "0.8125rem", fontWeight: 600, letterSpacing: "0.12em", color: "#999", textTransform: "uppercase", marginBottom: "1rem" }}>Your Instructors</p>
+        <h2 style={{ fontSize: "clamp(1.75rem, 4vw, 2.5rem)", fontWeight: 800, letterSpacing: "-0.025em", marginBottom: "3rem" }}>
+          Built by people who&apos;ve done it.
+        </h2>
+        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: "2rem" }}>
+          {[
+            {
+              name: "Julian Brown",
+              photo: "/julian-brown.png",
+              credentials: ["2021 AAU Mr. Universe — Classic Physique", "Pro Natural Bodybuilder", "Former D1 Baseball Player", "15+ Years Personal Training"],
+            },
+            {
+              name: "David Reuter",
+              photo: "/dave-reuter.png",
+              credentials: ["Former D1 Wrestler & HS Wrestling Coach", "Competitive Bodybuilder", "15+ Years Fitness Industry", "Co-owner, The Yard Fitness since 2010"],
+            },
+          ].map((i) => (
+            <div key={i.name}>
+              <div style={{ borderRadius: "10px", overflow: "hidden", marginBottom: "1.25rem", background: "#f4f4f4" }}>
+                <Image src={i.photo} alt={i.name} width={400} height={400} style={{ width: "100%", height: "auto", display: "block", objectFit: "cover", objectPosition: "top" }} />
               </div>
-            ))}
-          </div>
+              <ul style={{ listStyle: "none", padding: 0, margin: 0 }}>
+                {i.credentials.map((c) => (
+                  <li key={c} style={{ color: "#555", fontSize: "0.9375rem", lineHeight: 1.9, display: "flex", gap: "0.5rem" }}>
+                    <span style={{ color: "#c00", flexShrink: 0 }}>—</span>{c}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
         </div>
       </section>
 
       {/* FAQ */}
-      <section style={{ background: "#111", borderTop: "1px solid #1a1a1a", padding: "6rem 2rem" }}>
-        <div style={{ maxWidth: "44rem", margin: "0 auto" }}>
-          <h2 style={{ fontSize: "clamp(2rem, 5vw, 2.75rem)", fontWeight: 900, marginBottom: "3rem", textAlign: "center", letterSpacing: "-0.02em" }}>
-            Common <span style={{ color: R }}>Questions</span>
+      <section style={{ background: "#f7f7f7", padding: "5rem 2rem" }}>
+        <div style={{ maxWidth: "720px", margin: "0 auto" }}>
+          <p style={{ fontSize: "0.8125rem", fontWeight: 600, letterSpacing: "0.12em", color: "#999", textTransform: "uppercase", marginBottom: "1rem" }}>FAQ</p>
+          <h2 style={{ fontSize: "clamp(1.75rem, 4vw, 2.5rem)", fontWeight: 800, letterSpacing: "-0.025em", marginBottom: "3rem" }}>
+            Common questions.
           </h2>
-          <div style={{ display: "flex", flexDirection: "column", gap: "0.625rem" }}>
-            {[
-              {
-                q: "Do I need a certification before taking this course?",
-                a: "No — but certifications are helpful when it comes to obtaining liability insurance. They also help you look knowledgeable and demonstrate due diligence in the event of a legal situation. We recommend getting certified if you haven't already.",
-              },
-              {
-                q: "I already work at a gym. Is this relevant to me?",
-                a: "If you work at a gym — this is exactly for you. Unless you're already running your own facility, this course was built with you in mind.",
-              },
-              {
-                q: "How long does the course take to complete?",
-                a: "The course as a whole should only take a few hours to complete. It's designed to be direct and actionable — not bloated. You can go through it in a single sitting or work through it module by module at your own pace.",
-              },
-              {
-                q: "Is this based on real experience or theory?",
-                a: "It's based on the real experience of two independent trainers who opened their own gym in 2010. This is their model — what they actually did, what worked, and what they'd tell themselves before they started.",
-              },
-              {
-                q: "What if I'm in a different market?",
-                a: "As long as you're in the gym industry, this is the right market. The fundamentals of location, overhead, and client acquisition apply whether you're opening in Phoenix, New York, or anywhere in between.",
-              },
-              {
-                q: "What do I actually get when I buy?",
-                a: "A fast-track path of knowledge — what to do and what not to do when opening a gym. Built from 15+ years of real ownership, compressed into a course you can finish in an afternoon.",
-              },
-            ].map((item, idx) => (
-              <FaqItem key={idx} q={item.q} a={item.a} R={R} />
+          <div>
+            {faqs.map((item, idx) => (
+              <FaqItem key={idx} q={item.q} a={item.a} />
             ))}
           </div>
         </div>
       </section>
 
       {/* ENROLL */}
-      <section id="enroll" style={{ background: "#0a0a0a", borderTop: `2px solid ${R}`, padding: "6rem 2rem", textAlign: "center" }}>
-        <div style={{ maxWidth: "30rem", margin: "0 auto" }}>
-          <h2 style={{ fontSize: "clamp(2.25rem, 6vw, 3.25rem)", fontWeight: 900, marginBottom: "0.75rem", letterSpacing: "-0.02em" }}>Own Your Gym.</h2>
-          <p style={{ color: "#777", fontSize: "1.125rem", marginBottom: "3rem" }}>One-time payment. Lifetime access.</p>
-          <div style={{ background: "#111", border: "1px solid #252525", borderRadius: "10px", padding: "2.5rem", marginBottom: "1.5rem" }}>
-            <p style={{ color: "#555", fontSize: "0.8rem", textTransform: "uppercase", letterSpacing: "0.2em", marginBottom: "0.5rem" }}>Full Course Access</p>
-            <p style={{ fontSize: "4rem", fontWeight: 900, color: R, lineHeight: 1, marginBottom: "2rem" }}>$197</p>
-            <ul style={{ textAlign: "left", listStyle: "none", padding: 0, margin: "0 0 2rem" }}>
-              {["7 complete modules", "Written curriculum & resources", "Free Gym Startup Checklist", "Built by active gym owners"].map((item) => (
-                <li key={item} style={{ color: "#ccc", fontSize: "1.0625rem", lineHeight: 2.1, display: "flex", gap: "0.75rem" }}>
-                  <span style={{ color: R }}>✓</span>{item}
+      <section id="enroll" style={{ maxWidth: "720px", margin: "0 auto", padding: "6rem 2rem" }}>
+        <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "4rem", alignItems: "center" }}>
+          <div>
+            <p style={{ fontSize: "0.8125rem", fontWeight: 600, letterSpacing: "0.12em", color: "#999", textTransform: "uppercase", marginBottom: "1rem" }}>Enroll Today</p>
+            <h2 style={{ fontSize: "clamp(1.75rem, 4vw, 2.5rem)", fontWeight: 800, letterSpacing: "-0.025em", lineHeight: 1.15, marginBottom: "1.25rem" }}>
+              Own your gym.<br />Keep everything you earn.
+            </h2>
+            <p style={{ color: "#666", fontSize: "1rem", lineHeight: 1.75, marginBottom: 0 }}>
+              One-time payment. Lifetime access. Built by two gym owners who figured it out the hard way so you don&apos;t have to.
+            </p>
+          </div>
+          <div style={{ background: "#f7f7f7", borderRadius: "12px", padding: "2.25rem" }}>
+            <p style={{ color: "#aaa", fontSize: "0.8125rem", fontWeight: 500, marginBottom: "0.375rem" }}>Full course access</p>
+            <p style={{ fontSize: "3rem", fontWeight: 800, letterSpacing: "-0.04em", color: "#0f0f0f", lineHeight: 1, marginBottom: "1.75rem" }}>$197</p>
+            <ul style={{ listStyle: "none", padding: 0, margin: "0 0 2rem" }}>
+              {["7 complete modules", "Written curriculum & resources", "Free Gym Startup Checklist", "Lifetime access"].map((item) => (
+                <li key={item} style={{ color: "#444", fontSize: "0.9375rem", lineHeight: 2, display: "flex", gap: "0.625rem", alignItems: "center" }}>
+                  <span style={{ color: "#c00", fontSize: "0.75rem" }}>✓</span>{item}
                 </li>
               ))}
             </ul>
-            <a href="#" style={{ display: "block", background: R, color: "#fff", fontWeight: 900, padding: "1.1rem", borderRadius: "4px", fontSize: "1.0625rem", textTransform: "uppercase", letterSpacing: "0.08em" }}>
-              Enroll Now — $197
+            <a href="#" style={{ display: "block", background: "#0f0f0f", color: "#fff", fontWeight: 700, padding: "1rem", borderRadius: "8px", fontSize: "1rem", textAlign: "center", letterSpacing: "-0.01em" }}>
+              Enroll for $197
             </a>
+            <p style={{ color: "#bbb", fontSize: "0.8125rem", textAlign: "center", marginTop: "0.875rem" }}>Secure checkout · Instant access</p>
           </div>
-          <p style={{ color: "#333", fontSize: "0.875rem" }}>Secure checkout · Instant access</p>
         </div>
       </section>
 
       {/* FOOTER */}
-      <footer style={{ background: "#050505", borderTop: "1px solid #111", padding: "2rem", textAlign: "center" }}>
-        <p style={{ color: "#2a2a2a", fontSize: "0.875rem" }}>
+      <footer style={{ borderTop: "1px solid #ebebeb", padding: "2.5rem 2rem", textAlign: "center" }}>
+        <p style={{ color: "#aaa", fontSize: "0.875rem" }}>
           © {new Date().getFullYear()} MyGym Startup ·{" "}
-          <a href="https://www.theyardfitnessaz.com" target="_blank" rel="noopener noreferrer" style={{ color: "#3a3a3a" }}>The Yard Fitness · Gilbert, AZ</a>
+          <a href="https://www.theyardfitnessaz.com" target="_blank" rel="noopener noreferrer" style={{ color: "#bbb" }}>
+            The Yard Fitness · Gilbert, AZ
+          </a>
         </p>
       </footer>
     </main>

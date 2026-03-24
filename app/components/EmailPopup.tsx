@@ -7,12 +7,8 @@ export default function EmailPopup() {
   const [submitted, setSubmitted] = useState(false);
   const [loading, setLoading] = useState(false);
 
-  const R = "#cc0000";
-
   useEffect(() => {
-    // Don't show if already dismissed or subscribed this session
     if (sessionStorage.getItem("popup_dismissed")) return;
-
     const timer = setTimeout(() => setVisible(true), 4000);
     return () => clearTimeout(timer);
   }, []);
@@ -25,7 +21,6 @@ export default function EmailPopup() {
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setLoading(true);
-    // TODO: wire to email provider
     await new Promise((r) => setTimeout(r, 800));
     setSubmitted(true);
     setLoading(false);
@@ -37,54 +32,43 @@ export default function EmailPopup() {
 
   return (
     <>
-      {/* Backdrop */}
-      <div
-        onClick={dismiss}
-        style={{ position: "fixed", inset: 0, background: "rgba(0,0,0,0.75)", zIndex: 100, backdropFilter: "blur(3px)" }}
-      />
-
-      {/* Modal */}
+      <div onClick={dismiss} style={{ position: "fixed", inset: 0, background: "rgba(0,0,0,0.4)", zIndex: 100, backdropFilter: "blur(4px)" }} />
       <div style={{
         position: "fixed", top: "50%", left: "50%", transform: "translate(-50%,-50%)",
-        zIndex: 101, background: "#111", border: `2px solid ${R}`, borderRadius: "10px",
-        padding: "2.5rem 2.25rem", maxWidth: "420px", width: "calc(100% - 2rem)",
-        textAlign: "center", boxShadow: "0 0 60px rgba(204,0,0,0.25)"
+        zIndex: 101, background: "#fff", borderRadius: "14px", padding: "2.5rem 2.25rem",
+        maxWidth: "400px", width: "calc(100% - 2rem)", boxShadow: "0 20px 60px rgba(0,0,0,0.15)",
+        fontFamily: "Inter, sans-serif"
       }}>
-        {/* Close */}
-        <button onClick={dismiss} style={{ position: "absolute", top: "1rem", right: "1.25rem", background: "none", border: "none", color: "#555", fontSize: "1.25rem", cursor: "pointer", lineHeight: 1 }}>
-          ✕
-        </button>
+        <button onClick={dismiss} style={{ position: "absolute", top: "1.125rem", right: "1.25rem", background: "none", border: "none", color: "#bbb", fontSize: "1.125rem", cursor: "pointer", lineHeight: 1 }}>✕</button>
 
         {submitted ? (
-          <>
-            <div style={{ fontSize: "2.5rem", marginBottom: "1rem" }}>🎉</div>
-            <h3 style={{ fontWeight: 900, fontSize: "1.375rem", color: "#fff", marginBottom: "0.5rem" }}>You&apos;re in!</h3>
-            <p style={{ color: "#999", fontSize: "1rem" }}>Check your email for your <span style={{ color: R, fontWeight: 700 }}>10% off</span> code.</p>
-          </>
+          <div style={{ textAlign: "center", padding: "1rem 0" }}>
+            <div style={{ fontSize: "2rem", marginBottom: "0.875rem" }}>✓</div>
+            <h3 style={{ fontWeight: 700, fontSize: "1.25rem", color: "#0f0f0f", marginBottom: "0.5rem" }}>You&apos;re in.</h3>
+            <p style={{ color: "#888", fontSize: "0.9375rem" }}>Your <strong style={{ color: "#c00" }}>10% off</strong> code is on its way.</p>
+          </div>
         ) : (
           <>
-            <p style={{ color: R, fontWeight: 700, fontSize: "0.75rem", letterSpacing: "0.25em", textTransform: "uppercase", marginBottom: "0.75rem" }}>
-              Limited Offer
-            </p>
-            <h3 style={{ fontWeight: 900, fontSize: "1.625rem", color: "#fff", lineHeight: 1.2, marginBottom: "0.75rem" }}>
-              Get <span style={{ color: R }}>10% Off</span><br />Your Enrollment
+            <p style={{ fontSize: "0.75rem", fontWeight: 600, letterSpacing: "0.12em", color: "#999", textTransform: "uppercase", marginBottom: "0.875rem" }}>Before you go</p>
+            <h3 style={{ fontWeight: 800, fontSize: "1.5rem", color: "#0f0f0f", lineHeight: 1.2, letterSpacing: "-0.02em", marginBottom: "0.75rem" }}>
+              Get 10% off your enrollment
             </h3>
-            <p style={{ color: "#999", fontSize: "1rem", lineHeight: 1.7, marginBottom: "1.75rem" }}>
-              Drop your email and we&apos;ll send you a discount code plus the free Gym Startup Checklist.
+            <p style={{ color: "#777", fontSize: "0.9375rem", lineHeight: 1.7, marginBottom: "1.75rem" }}>
+              Enter your email and we&apos;ll send you a discount code plus the free Gym Startup Checklist.
             </p>
             <form onSubmit={handleSubmit} style={{ display: "flex", flexDirection: "column", gap: "0.75rem" }}>
               <input
                 type="email" required value={email} onChange={(e) => setEmail(e.target.value)}
                 placeholder="Your email address"
-                style={{ background: "#1a1a1a", border: "1px solid #333", borderRadius: "4px", padding: "1rem 1.25rem", color: "#f0f0f0", fontSize: "1rem", outline: "none", width: "100%", boxSizing: "border-box" }}
+                style={{ background: "#f7f7f7", border: "1px solid #e8e8e8", borderRadius: "8px", padding: "0.875rem 1.125rem", color: "#0f0f0f", fontSize: "1rem", outline: "none", width: "100%" }}
               />
               <button type="submit" disabled={loading}
-                style={{ background: R, color: "#fff", fontWeight: 900, padding: "1rem", borderRadius: "4px", fontSize: "1rem", textTransform: "uppercase", letterSpacing: "0.07em", cursor: "pointer", opacity: loading ? 0.65 : 1, border: "none" }}>
-                {loading ? "Sending..." : "Claim My 10% Off"}
+                style={{ background: "#0f0f0f", color: "#fff", fontWeight: 700, padding: "0.9rem", borderRadius: "8px", fontSize: "0.9375rem", cursor: "pointer", opacity: loading ? 0.6 : 1, border: "none" }}>
+                {loading ? "Sending…" : "Claim 10% off"}
               </button>
             </form>
-            <button onClick={dismiss} style={{ background: "none", border: "none", color: "#444", fontSize: "0.8125rem", marginTop: "1rem", cursor: "pointer" }}>
-              No thanks, I&apos;ll pay full price
+            <button onClick={dismiss} style={{ background: "none", border: "none", color: "#bbb", fontSize: "0.8125rem", marginTop: "1rem", cursor: "pointer", display: "block", width: "100%", textAlign: "center" }}>
+              No thanks
             </button>
           </>
         )}
