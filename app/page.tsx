@@ -191,30 +191,30 @@ export default function Home() {
             Common <span style={{ color: R }}>Questions</span>
           </h2>
           <div style={{ display: "flex", flexDirection: "column", gap: "0.625rem" }}>
-            {[
+            [
               {
                 q: "Do I need a certification before taking this course?",
-                a: "No. This course is about the business side of owning a gym — finding a location, managing overhead, and acquiring clients. If you're already training clients (certified or not), you have everything you need to get value from this material.",
+                a: "No — but certifications are helpful when it comes to obtaining liability insurance. They also help you look knowledgeable and demonstrate due diligence in the event of a legal situation. We recommend getting certified if you haven't already.",
               },
               {
                 q: "I already work at a gym. Is this relevant to me?",
-                a: "Yes — that's exactly who this is for. If you're splitting revenue with a box gym and wondering what it would look like to keep everything you earn, this course walks you through exactly how to make that transition.",
+                a: "If you work at a gym — this is exactly for you. Unless you're already running your own facility, this course was built with you in mind.",
               },
               {
                 q: "How long does the course take to complete?",
-                a: "The course is self-paced with lifetime access. Most people work through it in a weekend. The material is written to be actionable, not padded — you'll be done before you know it and already thinking about your next move.",
+                a: "The course as a whole should only take a few hours to complete. It's designed to be direct and actionable — not bloated. You can go through it in a single sitting or work through it module by module at your own pace.",
               },
               {
                 q: "Is this based on real experience or theory?",
-                a: "Real experience. Julian and Dave have been running The Yard Fitness in Gilbert, AZ since 2010. Everything in this course reflects decisions they've actually made — what worked, what didn't, and what they'd do differently.",
+                a: "It's based on the real experience of two independent trainers who opened their own gym in 2010. This is their model — what they actually did, what worked, and what they'd tell themselves before they started.",
               },
               {
-                q: "What if I'm in a different market — not Arizona?",
-                a: "The principles apply everywhere. Location strategy, overhead management, equipment buying, and client acquisition work the same whether you're in Phoenix, Chicago, or Miami. The specifics of your market will vary; the framework doesn't.",
+                q: "What if I'm in a different market?",
+                a: "As long as you're in the gym industry, this is the right market. The fundamentals of location, overhead, and client acquisition apply whether you're opening in Phoenix, New York, or anywhere in between.",
               },
               {
                 q: "What do I actually get when I buy?",
-                a: "Immediate access to the full course portal: 7 written modules covering every stage of opening and running your own training facility. You'll also receive the free Gym Startup Checklist. All content is accessible online — no downloads required.",
+                a: "A fast-track path of knowledge — what to do and what not to do when opening a gym. Built from 15+ years of real ownership, compressed into a course you can finish in an afternoon.",
               },
             ].map((item, idx) => (
               <FaqItem key={idx} q={item.q} a={item.a} R={R} />
