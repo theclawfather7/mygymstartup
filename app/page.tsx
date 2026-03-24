@@ -2,6 +2,7 @@
 import { useState } from "react";
 import Image from "next/image";
 import EmailPopup from "./components/EmailPopup";
+import ChatWidget from "./components/ChatWidget";
 
 const modules = [
   { num: "01", title: "Foundations of a Successful Trainer", points: ["Characteristics of top earners", "Professionalism, reliability, and client trust", "Why consistency beats perfection"] },
@@ -75,6 +76,7 @@ export default function Home() {
   return (
     <main style={{ background: "#fff", color: "#0f0f0f" }}>
       <EmailPopup />
+      <ChatWidget />
 
       {/* NAV */}
       <nav style={{ position: "fixed", top: 0, width: "100%", zIndex: 50, background: "rgba(255,255,255,0.95)", backdropFilter: "blur(10px)", borderBottom: "1px solid #ebebeb", padding: "1rem 2rem", display: "flex", justifyContent: "space-between", alignItems: "center" }}>
