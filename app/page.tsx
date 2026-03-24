@@ -91,7 +91,7 @@ export default function Home() {
       {/* HERO */}
       <section style={{ padding: "8rem 2rem 6rem", textAlign: "center", position: "relative" }}>
         <div style={{ position: "relative", zIndex: 1, maxWidth: "720px", margin: "0 auto" }}>
-          <p style={{ fontSize: "0.8125rem", fontWeight: 600, letterSpacing: "0.12em", color: "#ff6b6b", textTransform: "uppercase", marginBottom: "1.5rem" }}>
+          <p style={{ fontSize: "0.875rem", fontWeight: 700, letterSpacing: "0.12em", color: "#fff", textTransform: "uppercase", marginBottom: "1.5rem", textShadow: "0 1px 6px rgba(0,0,0,0.8)", background: "rgba(204,0,0,0.75)", display: "inline-block", padding: "0.3rem 0.875rem", borderRadius: "4px" }}>
             For Personal Trainers &amp; Fitness Coaches
           </p>
           <h1 style={{ fontSize: "clamp(2.5rem, 6vw, 4rem)", fontWeight: 800, lineHeight: 1.1, letterSpacing: "-0.03em", color: "#fff", marginBottom: "1.75rem" }}>
