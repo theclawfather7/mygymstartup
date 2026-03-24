@@ -92,7 +92,7 @@ export default function Home() {
           For Personal Trainers &amp; Fitness Coaches
         </p>
         <h1 style={{ fontSize: "clamp(2.5rem, 6vw, 4rem)", fontWeight: 800, lineHeight: 1.1, letterSpacing: "-0.03em", color: "#0f0f0f", marginBottom: "1.75rem" }}>
-          Stop training other<br />people&apos;s members.
+          Stop training <span style={{ color: "#c00" }}>other<br />people&apos;s members.</span>
         </h1>
         <p style={{ fontSize: "1.1875rem", color: "#444", lineHeight: 1.75, maxWidth: "540px", marginBottom: "2.5rem", margin: "0 auto 2.5rem" }}>
           A practical course for fitness professionals who are ready to open their own gym — built by two owners with 30+ years of combined experience and 15 years of running a successful private facility.
@@ -107,10 +107,8 @@ export default function Home() {
         </div>
       </section>
 
-      {/* DIVIDER */}
-      <div style={{ height: "1px", background: "#ebebeb", maxWidth: "720px", margin: "0 auto" }} />
-
       {/* WHAT YOU'LL LEARN */}
+      <div style={{ borderTop: "2px solid #0f0f0f", maxWidth: "720px", margin: "0 auto" }} />
       <section style={{ maxWidth: "720px", margin: "0 auto", padding: "6rem 2rem" }}>
         <p style={{ fontSize: "0.8125rem", fontWeight: 600, letterSpacing: "0.12em", color: "#999", textTransform: "uppercase", marginBottom: "1rem" }}>The Curriculum</p>
         <h2 style={{ fontSize: "clamp(1.75rem, 4vw, 2.5rem)", fontWeight: 800, letterSpacing: "-0.025em", marginBottom: "0.75rem" }}>
@@ -146,6 +144,7 @@ export default function Home() {
       </section>
 
       {/* FREE CHECKLIST */}
+      <div style={{ height: "6px", background: "linear-gradient(90deg, #c00 0%, #ff6b6b 50%, #c00 100%)" }} />
       <section id="checklist" style={{ background: "#f7f7f7", padding: "5rem 2rem" }}>
         <div style={{ maxWidth: "480px", margin: "0 auto" }}>
           <p style={{ fontSize: "0.8125rem", fontWeight: 600, letterSpacing: "0.12em", color: "#999", textTransform: "uppercase", marginBottom: "1rem" }}>Free Download</p>
@@ -176,6 +175,7 @@ export default function Home() {
       </section>
 
       {/* INSTRUCTORS */}
+      <div style={{ height: "6px", background: "linear-gradient(90deg, #c00 0%, #ff6b6b 50%, #c00 100%)" }} />
       <section style={{ maxWidth: "720px", margin: "0 auto", padding: "6rem 2rem" }}>
         <p style={{ fontSize: "0.8125rem", fontWeight: 600, letterSpacing: "0.12em", color: "#999", textTransform: "uppercase", marginBottom: "1rem" }}>Your Instructors</p>
         <h2 style={{ fontSize: "clamp(1.75rem, 4vw, 2.5rem)", fontWeight: 800, letterSpacing: "-0.025em", marginBottom: "3rem" }}>
@@ -211,6 +211,7 @@ export default function Home() {
       </section>
 
       {/* FAQ */}
+      <div style={{ height: "6px", background: "linear-gradient(90deg, #c00 0%, #ff6b6b 50%, #c00 100%)" }} />
       <section style={{ background: "#f7f7f7", padding: "5rem 2rem" }}>
         <div style={{ maxWidth: "720px", margin: "0 auto" }}>
           <p style={{ fontSize: "0.8125rem", fontWeight: 600, letterSpacing: "0.12em", color: "#999", textTransform: "uppercase", marginBottom: "1rem" }}>FAQ</p>
@@ -226,6 +227,7 @@ export default function Home() {
       </section>
 
       {/* ENROLL */}
+      <div style={{ height: "6px", background: "linear-gradient(90deg, #c00 0%, #ff6b6b 50%, #c00 100%)" }} />
       <section id="enroll" style={{ maxWidth: "720px", margin: "0 auto", padding: "6rem 2rem" }}>
         <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "4rem", alignItems: "center" }}>
           <div>
