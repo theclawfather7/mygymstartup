@@ -265,7 +265,7 @@ export default function Home() {
       {/* ENROLL */}
       <div style={{ height: "6px", background: "linear-gradient(90deg, #c00 0%, #ff6b6b 50%, #c00 100%)" }} />
       <section id="enroll" style={{ maxWidth: "720px", margin: "0 auto", padding: "6rem 2rem" }}>
-        <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "4rem", alignItems: "center" }}>
+        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: "3rem", alignItems: "center" }}>
           <div>
             <p style={{ fontSize: "0.8125rem", fontWeight: 600, letterSpacing: "0.12em", color: "#999", textTransform: "uppercase", marginBottom: "1rem" }}>Enroll Today</p>
             <h2 style={{ fontSize: "clamp(1.75rem, 4vw, 2.5rem)", fontWeight: 800, letterSpacing: "-0.025em", lineHeight: 1.15, marginBottom: "1.25rem" }}>
