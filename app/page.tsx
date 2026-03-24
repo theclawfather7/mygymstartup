@@ -74,14 +74,14 @@ export default function Home() {
   };
 
   return (
-    <main style={{ background: "#fff", color: "#0f0f0f" }}>
+    <main style={{ background: "rgba(255,255,255,0.92)", color: "#0f0f0f" }}>
       <EmailPopup />
       <ChatWidget />
 
       {/* NAV */}
-      <nav style={{ position: "fixed", top: 0, width: "100%", zIndex: 50, background: "rgba(255,255,255,0.95)", backdropFilter: "blur(10px)", borderBottom: "1px solid #ebebeb", padding: "1rem 2rem", display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-        <span style={{ fontWeight: 800, fontSize: "1.0625rem", letterSpacing: "-0.01em", color: "#0f0f0f" }}>
-          MyGym<span style={{ color: "#c00" }}>Startup</span>
+      <nav style={{ position: "fixed", top: 0, width: "100%", zIndex: 50, background: "rgba(10,10,10,0.85)", backdropFilter: "blur(12px)", borderBottom: "1px solid rgba(255,255,255,0.1)", padding: "1rem 2rem", display: "flex", justifyContent: "space-between", alignItems: "center" }}>
+        <span style={{ fontWeight: 800, fontSize: "1.0625rem", letterSpacing: "-0.01em", color: "#fff" }}>
+          MyGym<span style={{ color: "#ff4444" }}>Startup</span>
         </span>
         <a href="#enroll" style={{ background: "#0f0f0f", color: "#fff", fontWeight: 600, padding: "0.55rem 1.25rem", borderRadius: "6px", fontSize: "0.875rem", letterSpacing: "0.01em" }}>
           Enroll — $197
@@ -89,8 +89,8 @@ export default function Home() {
       </nav>
 
       {/* HERO */}
-      <section style={{ padding: "8rem 2rem 6rem", textAlign: "center", position: "relative", backgroundImage: "url('/gym-bg.jpg')", backgroundSize: "cover", backgroundPosition: "center" }}>
-        <div style={{ position: "absolute", inset: 0, background: "rgba(0,0,0,0.72)" }} />
+      <section style={{ padding: "8rem 2rem 6rem", textAlign: "center", position: "relative" }}>
+        <div style={{ position: "absolute", inset: 0, background: "rgba(0,0,0,0.65)" }} />
         <div style={{ position: "relative", zIndex: 1, maxWidth: "720px", margin: "0 auto" }}>
           <p style={{ fontSize: "0.8125rem", fontWeight: 600, letterSpacing: "0.12em", color: "#ff6b6b", textTransform: "uppercase", marginBottom: "1.5rem" }}>
             For Personal Trainers &amp; Fitness Coaches
@@ -128,7 +128,7 @@ export default function Home() {
             { icon: "💰", title: "Price yourself correctly", desc: "Too high and you limit your market. Too low and you're working all day without paying your bills. Learn how to find the balance that actually works." },
             { icon: "📣", title: "Acquire clients on any budget", desc: "Free strategies like social media and referrals, plus how to run targeted ads when you're ready to scale. Build a client base without a big marketing budget." },
           ].map((item) => (
-            <div key={item.title} style={{ padding: "1.5rem", background: "#f7f7f7", borderRadius: "10px" }}>
+            <div key={item.title} style={{ padding: "1.5rem", background: "rgba(245,245,245,0.92)", borderRadius: "10px" }}>
               <div style={{ fontSize: "1.5rem", marginBottom: "0.75rem" }}>{item.icon}</div>
               <h3 style={{ fontWeight: 700, fontSize: "1rem", color: "#0f0f0f", marginBottom: "0.5rem" }}>{item.title}</h3>
               <p style={{ color: "#666", fontSize: "0.9375rem", lineHeight: 1.7, margin: 0 }}>{item.desc}</p>
@@ -176,7 +176,7 @@ export default function Home() {
 
       {/* FREE CHECKLIST */}
       <div style={{ height: "6px", background: "linear-gradient(90deg, #c00 0%, #ff6b6b 50%, #c00 100%)" }} />
-      <section id="checklist" style={{ background: "#f7f7f7", padding: "5rem 2rem" }}>
+      <section id="checklist" style={{ background: "rgba(245,245,245,0.92)", padding: "5rem 2rem" }}>
         <div style={{ maxWidth: "480px", margin: "0 auto" }}>
           <p style={{ fontSize: "0.8125rem", fontWeight: 600, letterSpacing: "0.12em", color: "#999", textTransform: "uppercase", marginBottom: "1rem" }}>Free Download</p>
           <h2 style={{ fontSize: "clamp(1.5rem, 4vw, 2.25rem)", fontWeight: 800, letterSpacing: "-0.025em", marginBottom: "0.75rem" }}>
@@ -186,7 +186,7 @@ export default function Home() {
             25 things every trainer must know before opening their own facility. No fluff.
           </p>
           {submitted ? (
-            <div style={{ background: "#fff", border: "1px solid #e0e0e0", borderRadius: "8px", padding: "1.5rem", color: "#0f0f0f", fontWeight: 600, fontSize: "1rem" }}>
+            <div style={{ background: "rgba(255,255,255,0.92)", border: "1px solid #e0e0e0", borderRadius: "8px", padding: "1.5rem", color: "#0f0f0f", fontWeight: 600, fontSize: "1rem" }}>
               ✓ Check your email — it&apos;s on its way.
             </div>
           ) : (
@@ -194,7 +194,7 @@ export default function Home() {
               <input
                 type="email" required value={email} onChange={(e) => setEmail(e.target.value)}
                 placeholder="Your email address"
-                style={{ flex: 1, minWidth: "220px", background: "#fff", border: "1px solid #ddd", borderRadius: "8px", padding: "0.875rem 1.125rem", color: "#0f0f0f", fontSize: "1rem", outline: "none" }}
+                style={{ flex: 1, minWidth: "220px", background: "rgba(255,255,255,0.92)", border: "1px solid #ddd", borderRadius: "8px", padding: "0.875rem 1.125rem", color: "#0f0f0f", fontSize: "1rem", outline: "none" }}
               />
               <button type="submit" disabled={loading}
                 style={{ background: "#0f0f0f", color: "#fff", fontWeight: 600, padding: "0.875rem 1.5rem", borderRadius: "8px", fontSize: "0.9375rem", cursor: "pointer", opacity: loading ? 0.6 : 1, border: "none", whiteSpace: "nowrap" }}>
@@ -227,7 +227,7 @@ export default function Home() {
               credentials: ["Co-Owner of The Yard Fitness", "Certified Personal Trainer", "Former D1 Wrestler & HS Wrestling Coach", "Competitive Bodybuilder", "15+ Years Experience"],
             },
           ].map((i) => (
-            <div key={i.name} style={{ background: "#f7f7f7", borderRadius: "12px", overflow: "hidden" }}>
+            <div key={i.name} style={{ background: "rgba(245,245,245,0.92)", borderRadius: "12px", overflow: "hidden" }}>
               {/* Photo on top */}
               <Image src={i.photo} alt={i.name} width={600} height={500} style={{ display: "block", width: "100%", height: "320px", objectFit: "cover", objectPosition: "top" }} />
               {/* Bio below */}
@@ -251,7 +251,7 @@ export default function Home() {
 
       {/* FAQ */}
       <div style={{ height: "6px", background: "linear-gradient(90deg, #c00 0%, #ff6b6b 50%, #c00 100%)" }} />
-      <section style={{ background: "#f7f7f7", padding: "5rem 2rem" }}>
+      <section style={{ background: "rgba(245,245,245,0.92)", padding: "5rem 2rem" }}>
         <div style={{ maxWidth: "720px", margin: "0 auto" }}>
           <p style={{ fontSize: "0.8125rem", fontWeight: 600, letterSpacing: "0.12em", color: "#999", textTransform: "uppercase", marginBottom: "1rem" }}>FAQ</p>
           <h2 style={{ fontSize: "clamp(1.75rem, 4vw, 2.5rem)", fontWeight: 800, letterSpacing: "-0.025em", marginBottom: "3rem" }}>
@@ -278,7 +278,7 @@ export default function Home() {
               One-time payment. Lifetime access. Built by two gym owners who figured it out the hard way so you don&apos;t have to.
             </p>
           </div>
-          <div style={{ background: "#f7f7f7", borderRadius: "12px", padding: "2.25rem" }}>
+          <div style={{ background: "rgba(245,245,245,0.92)", borderRadius: "12px", padding: "2.25rem" }}>
             <p style={{ color: "#aaa", fontSize: "0.8125rem", fontWeight: 500, marginBottom: "0.375rem" }}>Full course access</p>
             <p style={{ fontSize: "3rem", fontWeight: 800, letterSpacing: "-0.04em", color: "#0f0f0f", lineHeight: 1, marginBottom: "1.75rem" }}>$197</p>
             <ul style={{ listStyle: "none", padding: 0, margin: "0 0 2rem" }}>
