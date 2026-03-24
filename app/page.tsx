@@ -89,23 +89,26 @@ export default function Home() {
       </nav>
 
       {/* HERO */}
-      <section style={{ paddingTop: "7rem", paddingBottom: "6rem", maxWidth: "720px", margin: "0 auto", padding: "8rem 2rem 6rem", textAlign: "center" }}>
-        <p style={{ fontSize: "0.8125rem", fontWeight: 600, letterSpacing: "0.12em", color: "#c00", textTransform: "uppercase", marginBottom: "1.5rem" }}>
-          For Personal Trainers &amp; Fitness Coaches
-        </p>
-        <h1 style={{ fontSize: "clamp(2.5rem, 6vw, 4rem)", fontWeight: 800, lineHeight: 1.1, letterSpacing: "-0.03em", color: "#0f0f0f", marginBottom: "1.75rem" }}>
-          Stop training <span style={{ color: "#c00" }}>other<br />people&apos;s members.</span>
-        </h1>
-        <p style={{ fontSize: "1.1875rem", color: "#444", lineHeight: 1.75, maxWidth: "540px", marginBottom: "2.5rem", margin: "0 auto 2.5rem" }}>
-          A practical course for fitness professionals who are ready to open their own gym — built by two owners with 30+ years of combined experience and 15 years of running a successful private facility.
-        </p>
-        <div style={{ display: "flex", gap: "0.875rem", flexWrap: "wrap" }}>
-          <a href="#enroll" style={{ background: "#0f0f0f", color: "#fff", fontWeight: 700, padding: "0.9rem 2rem", borderRadius: "8px", fontSize: "1rem" }}>
-            Enroll for $197
-          </a>
-          <a href="#checklist" style={{ background: "#f4f4f4", color: "#0f0f0f", fontWeight: 600, padding: "0.9rem 2rem", borderRadius: "8px", fontSize: "1rem" }}>
-            Free Checklist
-          </a>
+      <section style={{ padding: "8rem 2rem 6rem", textAlign: "center", position: "relative", backgroundImage: "url('/gym-bg.jpg')", backgroundSize: "cover", backgroundPosition: "center" }}>
+        <div style={{ position: "absolute", inset: 0, background: "rgba(0,0,0,0.72)" }} />
+        <div style={{ position: "relative", zIndex: 1, maxWidth: "720px", margin: "0 auto" }}>
+          <p style={{ fontSize: "0.8125rem", fontWeight: 600, letterSpacing: "0.12em", color: "#ff6b6b", textTransform: "uppercase", marginBottom: "1.5rem" }}>
+            For Personal Trainers &amp; Fitness Coaches
+          </p>
+          <h1 style={{ fontSize: "clamp(2.5rem, 6vw, 4rem)", fontWeight: 800, lineHeight: 1.1, letterSpacing: "-0.03em", color: "#fff", marginBottom: "1.75rem" }}>
+            Stop training <span style={{ color: "#ff4444" }}>other<br />people&apos;s members.</span>
+          </h1>
+          <p style={{ fontSize: "1.1875rem", color: "#ddd", lineHeight: 1.75, maxWidth: "540px", margin: "0 auto 2.5rem" }}>
+            A practical course for fitness professionals who are ready to open their own gym — built by two owners with 30+ years of combined experience and 15 years of running a successful private facility.
+          </p>
+          <div style={{ display: "flex", gap: "0.875rem", justifyContent: "center", flexWrap: "wrap" }}>
+            <a href="#enroll" style={{ background: "#c00", color: "#fff", fontWeight: 700, padding: "0.9rem 2rem", borderRadius: "8px", fontSize: "1rem" }}>
+              Enroll for $197
+            </a>
+            <a href="#checklist" style={{ background: "rgba(255,255,255,0.12)", color: "#fff", fontWeight: 600, padding: "0.9rem 2rem", borderRadius: "8px", fontSize: "1rem", border: "1px solid rgba(255,255,255,0.3)" }}>
+              Free Checklist
+            </a>
+          </div>
         </div>
       </section>
 
