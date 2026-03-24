@@ -207,7 +207,7 @@ export default function Home() {
         <h2 style={{ fontSize: "clamp(1.75rem, 4vw, 2.5rem)", fontWeight: 800, letterSpacing: "-0.025em", marginBottom: "3rem" }}>
           Built by people who&apos;ve done it.
         </h2>
-        <div style={{ display: "flex", flexDirection: "column", gap: "3rem" }}>
+        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: "2rem" }}>
           {[
             {
               first: "Julian",
@@ -222,12 +222,12 @@ export default function Home() {
               credentials: ["Co-Owner of The Yard Fitness", "Certified Personal Trainer", "Former D1 Wrestler & HS Wrestling Coach", "Competitive Bodybuilder", "15+ Years Experience"],
             },
           ].map((i) => (
-            <div key={i.name} style={{ display: "flex", flexWrap: "wrap", gap: "1.75rem", alignItems: "flex-start", background: "#f7f7f7", borderRadius: "12px", padding: "1.75rem" }}>
-              {/* Photo */}
-              <Image src={i.photo} alt={i.name} width={180} height={240} style={{ display: "block", borderRadius: "8px", objectFit: "cover", objectPosition: "top", width: "clamp(120px, 25%, 180px)", height: "auto", flexShrink: 0 }} />
-              {/* Text */}
-              <div style={{ flex: "1 1 200px", minWidth: 0 }}>
-                <div style={{ fontSize: "1.25rem", marginBottom: "0.5rem" }}>🏋️</div>
+            <div key={i.name} style={{ background: "#f7f7f7", borderRadius: "12px", overflow: "hidden" }}>
+              {/* Photo on top */}
+              <Image src={i.photo} alt={i.name} width={600} height={500} style={{ display: "block", width: "100%", height: "320px", objectFit: "cover", objectPosition: "top" }} />
+              {/* Bio below */}
+              <div style={{ padding: "1.5rem" }}>
+                <div style={{ fontSize: "1.125rem", marginBottom: "0.5rem" }}>🏋️</div>
                 <h3 style={{ fontWeight: 900, fontSize: "0.9375rem", color: "#0f0f0f", marginBottom: "0.875rem", letterSpacing: "0.08em", textTransform: "uppercase" }}>
                   About {i.first}
                 </h3>
