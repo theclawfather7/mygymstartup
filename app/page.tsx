@@ -87,14 +87,14 @@ export default function Home() {
       </nav>
 
       {/* HERO */}
-      <section style={{ paddingTop: "7rem", paddingBottom: "6rem", maxWidth: "720px", margin: "0 auto", padding: "8rem 2rem 6rem" }}>
+      <section style={{ paddingTop: "7rem", paddingBottom: "6rem", maxWidth: "720px", margin: "0 auto", padding: "8rem 2rem 6rem", textAlign: "center" }}>
         <p style={{ fontSize: "0.8125rem", fontWeight: 600, letterSpacing: "0.12em", color: "#c00", textTransform: "uppercase", marginBottom: "1.5rem" }}>
           For Personal Trainers &amp; Fitness Coaches
         </p>
         <h1 style={{ fontSize: "clamp(2.5rem, 6vw, 4rem)", fontWeight: 800, lineHeight: 1.1, letterSpacing: "-0.03em", color: "#0f0f0f", marginBottom: "1.75rem" }}>
           Stop training other<br />people&apos;s members.
         </h1>
-        <p style={{ fontSize: "1.1875rem", color: "#444", lineHeight: 1.75, maxWidth: "540px", marginBottom: "2.5rem" }}>
+        <p style={{ fontSize: "1.1875rem", color: "#444", lineHeight: 1.75, maxWidth: "540px", marginBottom: "2.5rem", margin: "0 auto 2.5rem" }}>
           A practical course for fitness professionals who are ready to open their own gym — built by two owners with 30+ years of combined experience and 15 years of running a successful private facility.
         </p>
         <div style={{ display: "flex", gap: "0.875rem", flexWrap: "wrap" }}>
@@ -258,10 +258,7 @@ export default function Home() {
       {/* FOOTER */}
       <footer style={{ borderTop: "1px solid #ebebeb", padding: "2.5rem 2rem", textAlign: "center" }}>
         <p style={{ color: "#aaa", fontSize: "0.875rem" }}>
-          © {new Date().getFullYear()} MyGym Startup ·{" "}
-          <a href="https://www.theyardfitnessaz.com" target="_blank" rel="noopener noreferrer" style={{ color: "#bbb" }}>
-            The Yard Fitness · Gilbert, AZ
-          </a>
+          © {new Date().getFullYear()} MyGym Startup. All rights reserved.
         </p>
       </footer>
     </main>
