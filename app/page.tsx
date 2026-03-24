@@ -90,7 +90,6 @@ export default function Home() {
 
       {/* HERO */}
       <section style={{ padding: "8rem 2rem 6rem", textAlign: "center", position: "relative" }}>
-        <div style={{ position: "absolute", inset: 0, background: "rgba(0,0,0,0.65)" }} />
         <div style={{ position: "relative", zIndex: 1, maxWidth: "720px", margin: "0 auto" }}>
           <p style={{ fontSize: "0.8125rem", fontWeight: 600, letterSpacing: "0.12em", color: "#ff6b6b", textTransform: "uppercase", marginBottom: "1.5rem" }}>
             For Personal Trainers &amp; Fitness Coaches
