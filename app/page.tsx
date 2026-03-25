@@ -104,9 +104,7 @@ export default function Home() {
           <p style={{ fontSize: "1.1875rem", color: "#f0f0f0", lineHeight: 1.75, maxWidth: "540px", margin: "0 auto 1.25rem" }}>
             A practical course for fitness professionals who are ready to open their own gym — built by two owners with 30+ years of combined experience and 15 years of running a successful private facility.
           </p>
-          <p style={{ fontSize: "1rem", color: "#fff", fontWeight: 700, marginBottom: "2.5rem", display: "inline-block", background: "rgba(0,0,0,0.45)", padding: "0.4rem 1rem", borderRadius: "4px", border: "1px solid rgba(255,255,255,0.2)" }}>
-            ✓ No prior business experience necessary
-          </p>
+
           <div style={{ display: "flex", gap: "0.875rem", justifyContent: "center", flexWrap: "wrap" }}>
             <a href="#enroll" style={{ background: "#c00", color: "#fff", fontWeight: 700, padding: "0.9rem 2rem", borderRadius: "8px", fontSize: "1rem" }}>
               Enroll for $197
@@ -115,6 +113,23 @@ export default function Home() {
               Free Checklist
             </a>
           </div>
+        </div>
+      </section>
+
+      {/* NO EXPERIENCE NEEDED */}
+      <div style={{ height: "6px", background: "linear-gradient(90deg, #c00 0%, #ff6b6b 50%, #c00 100%)" }} />
+      <section style={{ padding: "6rem 2rem", textAlign: "center" }}>
+        <div style={{ maxWidth: "640px", margin: "0 auto" }}>
+          <p style={{ fontSize: "0.8125rem", fontWeight: 700, letterSpacing: "0.18em", color: "#ff6b6b", textTransform: "uppercase", marginBottom: "1.25rem" }}>The Biggest Barrier — Removed</p>
+          <h2 style={{ fontSize: "clamp(2rem, 5vw, 3.25rem)", fontWeight: 900, color: "#fff", lineHeight: 1.1, letterSpacing: "-0.03em", marginBottom: "1.5rem" }}>
+            No business experience<br /><span style={{ color: "#ff4444" }}>necessary.</span>
+          </h2>
+          <p style={{ fontSize: "1.1875rem", color: "#e8e8e8", lineHeight: 1.8, marginBottom: "2.5rem", maxWidth: "500px", margin: "0 auto 2.5rem" }}>
+            When Julian and Dave opened The Yard Fitness in 2010, neither of them had ever run a business. No MBA. No mentor. No roadmap. They figured it out — and built something that has lasted 15+ years.
+          </p>
+          <p style={{ fontSize: "1.1875rem", color: "#fff", fontWeight: 700, lineHeight: 1.8, maxWidth: "500px", margin: "0 auto 0" }}>
+            This course is everything they wish they had on day one.<br />You don&apos;t need experience. <span style={{ color: "#ff4444" }}>You just need this.</span>
+          </p>
         </div>
       </section>
 
