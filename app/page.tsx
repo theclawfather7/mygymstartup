@@ -16,6 +16,10 @@ const modules = [
 
 const faqs = [
   {
+    q: "Do I need prior business experience?",
+    a: "No — and that's the point. Neither Julian nor Dave had any business experience when they opened The Yard Fitness in 2010. This course is exactly what they wish they'd had. If you know how to train people, we'll teach you everything else.",
+  },
+  {
     q: "Do I need a certification before taking this course?",
     a: "No — but certifications are helpful when it comes to obtaining liability insurance. They also help you look knowledgeable and demonstrate due diligence in the event of a legal situation. We recommend getting certified if you haven't already.",
   },
@@ -97,8 +101,11 @@ export default function Home() {
           <h1 style={{ fontSize: "clamp(2.5rem, 6vw, 4rem)", fontWeight: 800, lineHeight: 1.1, letterSpacing: "-0.03em", color: "#fff", marginBottom: "1.75rem" }}>
             Stop training <span style={{ color: "#ff4444" }}>other<br />people&apos;s members.</span>
           </h1>
-          <p style={{ fontSize: "1.1875rem", color: "#f0f0f0", lineHeight: 1.75, maxWidth: "540px", margin: "0 auto 2.5rem" }}>
+          <p style={{ fontSize: "1.1875rem", color: "#f0f0f0", lineHeight: 1.75, maxWidth: "540px", margin: "0 auto 1.25rem" }}>
             A practical course for fitness professionals who are ready to open their own gym — built by two owners with 30+ years of combined experience and 15 years of running a successful private facility.
+          </p>
+          <p style={{ fontSize: "1rem", color: "#fff", fontWeight: 700, marginBottom: "2.5rem", display: "inline-block", background: "rgba(0,0,0,0.45)", padding: "0.4rem 1rem", borderRadius: "4px", border: "1px solid rgba(255,255,255,0.2)" }}>
+            ✓ No prior business experience necessary
           </p>
           <div style={{ display: "flex", gap: "0.875rem", justifyContent: "center", flexWrap: "wrap" }}>
             <a href="#enroll" style={{ background: "#c00", color: "#fff", fontWeight: 700, padding: "0.9rem 2rem", borderRadius: "8px", fontSize: "1rem" }}>
@@ -217,13 +224,13 @@ export default function Home() {
               first: "Julian",
               name: "Julian Brown",
               photo: "/julian-brown.png",
-              credentials: ["Co-Owner of The Yard Fitness", "Certified Personal Trainer", "Nutrition Fitness Specialist", "2021 AAU Mr. Universe", "16+ Years Experience"],
+              credentials: ["Co-Owner of The Yard Fitness", "Certified Personal Trainer", "Nutrition Fitness Specialist", "2021 AAU Mr. Universe", "16+ Years Experience", "No prior business experience when we started"],
             },
             {
               first: "Dave",
               name: "David Reuter",
               photo: "/dave-reuter.png",
-              credentials: ["Co-Owner of The Yard Fitness", "B.S. Exercise Physiology", "Former D1 Wrestler & HS Wrestling Coach", "Competitive Bodybuilder", "15+ Years Experience"],
+              credentials: ["Co-Owner of The Yard Fitness", "B.S. Exercise Physiology", "Former D1 Wrestler & HS Wrestling Coach", "Competitive Bodybuilder", "15+ Years Experience", "No prior business experience when we started"],
             },
           ].map((i) => (
             <div key={i.name} style={{ background: "transparent", borderRadius: "12px", overflow: "hidden" }}>
