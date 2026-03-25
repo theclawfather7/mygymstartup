@@ -223,7 +223,7 @@ export default function Home() {
               first: "Dave",
               name: "David Reuter",
               photo: "/dave-reuter.png",
-              credentials: ["Co-Owner of The Yard Fitness", "Certified Personal Trainer", "Former D1 Wrestler & HS Wrestling Coach", "Competitive Bodybuilder", "15+ Years Experience"],
+              credentials: ["Co-Owner of The Yard Fitness", "B.S. Exercise Physiology", "Former D1 Wrestler & HS Wrestling Coach", "Competitive Bodybuilder", "15+ Years Experience"],
             },
           ].map((i) => (
             <div key={i.name} style={{ background: "transparent", borderRadius: "12px", overflow: "hidden" }}>
