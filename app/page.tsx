@@ -286,31 +286,55 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ENROLL */}
+      {/* URGENCY BANNER */}
       <div style={{ height: "6px", background: "linear-gradient(90deg, #c00 0%, #ff6b6b 50%, #c00 100%)" }} />
+      <section style={{ background: "rgba(204,0,0,0.15)", borderTop: "1px solid rgba(255,100,100,0.3)", borderBottom: "1px solid rgba(255,100,100,0.3)", padding: "1.25rem 2rem", textAlign: "center" }}>
+        <p style={{ color: "#fff", fontSize: "0.9375rem", fontWeight: 600, margin: 0 }}>
+          🔥 <strong>Founding Member Pricing</strong> — Enroll at $197 before April 25th. Price increases to $297 at launch.
+        </p>
+      </section>
+
+      {/* ENROLL */}
       <section id="enroll" style={{ maxWidth: "720px", margin: "0 auto", padding: "6rem 2rem" }}>
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: "3rem", alignItems: "center" }}>
           <div>
-            <p style={{ fontSize: "0.8125rem", fontWeight: 600, letterSpacing: "0.12em", color: "#e0e0e0", textTransform: "uppercase", marginBottom: "1rem" }}>Enroll Today</p>
+            <p style={{ fontSize: "0.8125rem", fontWeight: 600, letterSpacing: "0.12em", color: "#e0e0e0", textTransform: "uppercase", marginBottom: "1rem" }}>Founding Member Offer</p>
             <h2 style={{ fontSize: "clamp(1.75rem, 4vw, 2.5rem)", fontWeight: 800, letterSpacing: "-0.025em", lineHeight: 1.15, marginBottom: "1.25rem" }}>
               Own your gym.<br />Keep everything you earn.
             </h2>
-            <p style={{ color: "#e0e0e0", fontSize: "1rem", lineHeight: 1.75, marginBottom: 0 }}>
+            <p style={{ color: "#e0e0e0", fontSize: "1rem", lineHeight: 1.75, marginBottom: "1.5rem" }}>
               One-time payment. Lifetime access. Built by two gym owners who figured it out the hard way so you don&apos;t have to.
             </p>
+            {/* Guarantee */}
+            <div style={{ background: "rgba(255,255,255,0.08)", border: "1px solid rgba(255,255,255,0.15)", borderRadius: "8px", padding: "1rem 1.25rem", display: "flex", gap: "0.875rem", alignItems: "flex-start" }}>
+              <span style={{ fontSize: "1.5rem", flexShrink: 0 }}>🛡️</span>
+              <div>
+                <p style={{ color: "#fff", fontWeight: 700, fontSize: "0.9375rem", margin: "0 0 0.25rem" }}>Satisfaction Guarantee</p>
+                <p style={{ color: "#e0e0e0", fontSize: "0.875rem", lineHeight: 1.6, margin: 0 }}>Complete the course. If you don&apos;t walk away with a clear plan for opening your gym, contact us within 7 days and we&apos;ll make it right.</p>
+              </div>
+            </div>
           </div>
-          <div style={{ background: "transparent", borderRadius: "12px", padding: "2.25rem" }}>
-            <p style={{ color: "#e0e0e0", fontSize: "0.8125rem", fontWeight: 500, marginBottom: "0.375rem" }}>Full course access</p>
-            <p style={{ fontSize: "3rem", fontWeight: 800, letterSpacing: "-0.04em", color: "#fff", lineHeight: 1, marginBottom: "1.75rem" }}>$197</p>
+          <div style={{ background: "rgba(0,0,0,0.45)", border: "1px solid rgba(255,255,255,0.12)", borderRadius: "12px", padding: "2.25rem" }}>
+            <div style={{ display: "flex", alignItems: "baseline", gap: "0.75rem", marginBottom: "0.375rem" }}>
+              <p style={{ fontSize: "3rem", fontWeight: 800, letterSpacing: "-0.04em", color: "#fff", lineHeight: 1, margin: 0 }}>$197</p>
+              <p style={{ color: "#ff6b6b", fontSize: "0.875rem", fontWeight: 600, margin: 0 }}>↑ $297 after Apr 25</p>
+            </div>
+            <p style={{ color: "#e0e0e0", fontSize: "0.8125rem", marginBottom: "1.75rem" }}>Founding member price · One-time · Lifetime access</p>
             <ul style={{ listStyle: "none", padding: 0, margin: "0 0 2rem" }}>
-              {["7 complete modules", "Written curriculum & resources", "Free Gym Startup Checklist", "Lifetime access"].map((item) => (
+              {[
+                "7 complete modules",
+                "Written curriculum & resources",
+                "Free Gym Startup Checklist",
+                "Lifetime access + future updates",
+                "Founding member pricing locked in",
+              ].map((item) => (
                 <li key={item} style={{ color: "#e8e8e8", fontSize: "0.9375rem", lineHeight: 2, display: "flex", gap: "0.625rem", alignItems: "center" }}>
-                  <span style={{ color: "#c00", fontSize: "0.75rem" }}>✓</span>{item}
+                  <span style={{ color: "#ff6b6b", fontSize: "0.875rem" }}>✓</span>{item}
                 </li>
               ))}
             </ul>
-            <a href="#" style={{ display: "block", background: "#0f0f0f", color: "#fff", fontWeight: 700, padding: "1rem", borderRadius: "8px", fontSize: "1rem", textAlign: "center", letterSpacing: "-0.01em" }}>
-              Enroll for $197
+            <a href="#" style={{ display: "block", background: "#c00", color: "#fff", fontWeight: 800, padding: "1.1rem", borderRadius: "8px", fontSize: "1.0625rem", textAlign: "center", letterSpacing: "-0.01em" }}>
+              Enroll for $197 →
             </a>
             <p style={{ color: "#e0e0e0", fontSize: "0.8125rem", textAlign: "center", marginTop: "0.875rem" }}>Secure checkout · Instant access</p>
           </div>
