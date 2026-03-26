@@ -286,19 +286,12 @@ export default function Home() {
         </div>
       </section>
 
-      {/* URGENCY BANNER */}
-      <div style={{ height: "6px", background: "linear-gradient(90deg, #c00 0%, #ff6b6b 50%, #c00 100%)" }} />
-      <section style={{ background: "rgba(204,0,0,0.15)", borderTop: "1px solid rgba(255,100,100,0.3)", borderBottom: "1px solid rgba(255,100,100,0.3)", padding: "1.25rem 2rem", textAlign: "center" }}>
-        <p style={{ color: "#fff", fontSize: "0.9375rem", fontWeight: 600, margin: 0 }}>
-          🔥 <strong>Founding Member Pricing</strong> — Enroll at $197 before April 25th. Price increases to $297 at launch.
-        </p>
-      </section>
-
       {/* ENROLL */}
+      <div style={{ height: "6px", background: "linear-gradient(90deg, #c00 0%, #ff6b6b 50%, #c00 100%)" }} />
       <section id="enroll" style={{ maxWidth: "720px", margin: "0 auto", padding: "6rem 2rem" }}>
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: "3rem", alignItems: "center" }}>
           <div>
-            <p style={{ fontSize: "0.8125rem", fontWeight: 600, letterSpacing: "0.12em", color: "#e0e0e0", textTransform: "uppercase", marginBottom: "1rem" }}>Founding Member Offer</p>
+            <p style={{ fontSize: "0.8125rem", fontWeight: 600, letterSpacing: "0.12em", color: "#e0e0e0", textTransform: "uppercase", marginBottom: "1rem" }}>Enroll Today</p>
             <h2 style={{ fontSize: "clamp(1.75rem, 4vw, 2.5rem)", fontWeight: 800, letterSpacing: "-0.025em", lineHeight: 1.15, marginBottom: "1.25rem" }}>
               Own your gym.<br />Keep everything you earn.
             </h2>
@@ -315,26 +308,17 @@ export default function Home() {
             </div>
           </div>
           <div style={{ background: "rgba(0,0,0,0.45)", border: "1px solid rgba(255,255,255,0.12)", borderRadius: "12px", padding: "2.25rem" }}>
-            <div style={{ display: "flex", alignItems: "baseline", gap: "0.75rem", marginBottom: "0.375rem" }}>
-              <p style={{ fontSize: "3rem", fontWeight: 800, letterSpacing: "-0.04em", color: "#fff", lineHeight: 1, margin: 0 }}>$197</p>
-              <p style={{ color: "#ff6b6b", fontSize: "0.875rem", fontWeight: 600, margin: 0 }}>↑ $297 after Apr 25</p>
-            </div>
-            <p style={{ color: "#e0e0e0", fontSize: "0.8125rem", marginBottom: "1.75rem" }}>Founding member price · One-time · Lifetime access</p>
+            <p style={{ color: "#e0e0e0", fontSize: "0.8125rem", fontWeight: 500, marginBottom: "0.375rem" }}>Full course access</p>
+            <p style={{ fontSize: "3rem", fontWeight: 800, letterSpacing: "-0.04em", color: "#fff", lineHeight: 1, marginBottom: "1.75rem" }}>$197</p>
             <ul style={{ listStyle: "none", padding: 0, margin: "0 0 2rem" }}>
-              {[
-                "7 complete modules",
-                "Written curriculum & resources",
-                "Free Gym Startup Checklist",
-                "Lifetime access + future updates",
-                "Founding member pricing locked in",
-              ].map((item) => (
+              {["7 complete modules", "Written curriculum & resources", "Free Gym Startup Checklist", "Lifetime access"].map((item) => (
                 <li key={item} style={{ color: "#e8e8e8", fontSize: "0.9375rem", lineHeight: 2, display: "flex", gap: "0.625rem", alignItems: "center" }}>
-                  <span style={{ color: "#ff6b6b", fontSize: "0.875rem" }}>✓</span>{item}
+                  <span style={{ color: "#c00", fontSize: "0.75rem" }}>✓</span>{item}
                 </li>
               ))}
             </ul>
             <a href="#" style={{ display: "block", background: "#c00", color: "#fff", fontWeight: 800, padding: "1.1rem", borderRadius: "8px", fontSize: "1.0625rem", textAlign: "center", letterSpacing: "-0.01em" }}>
-              Enroll for $197 →
+              Enroll for $197
             </a>
             <p style={{ color: "#e0e0e0", fontSize: "0.8125rem", textAlign: "center", marginTop: "0.875rem" }}>Secure checkout · Instant access</p>
           </div>
