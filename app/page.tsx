@@ -295,17 +295,9 @@ export default function Home() {
             <h2 style={{ fontSize: "clamp(1.75rem, 4vw, 2.5rem)", fontWeight: 800, letterSpacing: "-0.025em", lineHeight: 1.15, marginBottom: "1.25rem" }}>
               Own your gym.<br />Keep everything you earn.
             </h2>
-            <p style={{ color: "#e0e0e0", fontSize: "1rem", lineHeight: 1.75, marginBottom: "1.5rem" }}>
+            <p style={{ color: "#e0e0e0", fontSize: "1rem", lineHeight: 1.75, marginBottom: 0 }}>
               One-time payment. Lifetime access. Built by two gym owners who figured it out the hard way so you don&apos;t have to.
             </p>
-            {/* Guarantee */}
-            <div style={{ background: "rgba(255,255,255,0.08)", border: "1px solid rgba(255,255,255,0.15)", borderRadius: "8px", padding: "1rem 1.25rem", display: "flex", gap: "0.875rem", alignItems: "flex-start" }}>
-              <span style={{ fontSize: "1.5rem", flexShrink: 0 }}>🛡️</span>
-              <div>
-                <p style={{ color: "#fff", fontWeight: 700, fontSize: "0.9375rem", margin: "0 0 0.25rem" }}>Satisfaction Guarantee</p>
-                <p style={{ color: "#e0e0e0", fontSize: "0.875rem", lineHeight: 1.6, margin: 0 }}>Complete the course. If you don&apos;t walk away with a clear plan for opening your gym, contact us within 7 days and we&apos;ll make it right.</p>
-              </div>
-            </div>
           </div>
           <div style={{ background: "rgba(0,0,0,0.45)", border: "1px solid rgba(255,255,255,0.12)", borderRadius: "12px", padding: "2.25rem" }}>
             <p style={{ color: "#e0e0e0", fontSize: "0.8125rem", fontWeight: 500, marginBottom: "0.375rem" }}>Full course access</p>
