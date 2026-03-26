@@ -88,7 +88,7 @@ export default function Home() {
           MyGym<span style={{ color: "#ff4444" }}>Startup</span>
         </span>
         <a href="#enroll" style={{ background: "#0f0f0f", color: "#fff", fontWeight: 600, padding: "0.55rem 1.25rem", borderRadius: "6px", fontSize: "0.875rem", letterSpacing: "0.01em" }}>
-          Enroll — $1
+          Enroll — $197
         </a>
       </nav>
 
@@ -107,7 +107,7 @@ export default function Home() {
 
           <div style={{ display: "flex", gap: "0.875rem", justifyContent: "center", flexWrap: "wrap" }}>
             <a href="#enroll" style={{ background: "#c00", color: "#fff", fontWeight: 700, padding: "0.9rem 2rem", borderRadius: "8px", fontSize: "1rem" }}>
-              Enroll for $1
+              Enroll for $197
             </a>
             <a href="#checklist" style={{ background: "rgba(255,255,255,0.12)", color: "#fff", fontWeight: 600, padding: "0.9rem 2rem", borderRadius: "8px", fontSize: "1rem", border: "1px solid rgba(255,255,255,0.3)" }}>
               Free Checklist
@@ -301,7 +301,7 @@ export default function Home() {
           </div>
           <div style={{ background: "rgba(0,0,0,0.45)", border: "1px solid rgba(255,255,255,0.12)", borderRadius: "12px", padding: "2.25rem" }}>
             <p style={{ color: "#e0e0e0", fontSize: "0.8125rem", fontWeight: 500, marginBottom: "0.375rem" }}>Full course access</p>
-            <p style={{ fontSize: "3rem", fontWeight: 800, letterSpacing: "-0.04em", color: "#fff", lineHeight: 1, marginBottom: "1.75rem" }}>$1</p>
+            <p style={{ fontSize: "3rem", fontWeight: 800, letterSpacing: "-0.04em", color: "#fff", lineHeight: 1, marginBottom: "1.75rem" }}>$197</p>
             <ul style={{ listStyle: "none", padding: 0, margin: "0 0 2rem" }}>
               {["7 complete modules", "Written curriculum & resources", "Free Gym Startup Checklist", "Lifetime access"].map((item) => (
                 <li key={item} style={{ color: "#e8e8e8", fontSize: "0.9375rem", lineHeight: 2, display: "flex", gap: "0.625rem", alignItems: "center" }}>
@@ -310,7 +310,7 @@ export default function Home() {
               ))}
             </ul>
             <a href="#" style={{ display: "block", background: "#c00", color: "#fff", fontWeight: 800, padding: "1.1rem", borderRadius: "8px", fontSize: "1.0625rem", textAlign: "center", letterSpacing: "-0.01em" }}>
-              Enroll for $1
+              Enroll for $197
             </a>
             <p style={{ color: "#e0e0e0", fontSize: "0.8125rem", textAlign: "center", marginTop: "0.875rem" }}>Secure checkout · Instant access</p>
           </div>
