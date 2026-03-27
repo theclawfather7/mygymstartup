@@ -64,7 +64,7 @@ export default function ChatWidget() {
         }}>
           {/* Header */}
           <div style={{ background: "#0f0f0f", padding: "1rem 1.25rem", display: "flex", alignItems: "center", gap: "0.75rem" }}>
-            <div style={{ width: "36px", height: "36px", borderRadius: "50%", background: "#c00", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "1.125rem" }}>💪</div>
+            <div style={{ width: "36px", height: "36px", borderRadius: "50%", background: "#1d6ae5", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "1.125rem" }}>💪</div>
             <div>
               <p style={{ color: "#fff", fontWeight: 700, fontSize: "0.9375rem", margin: 0 }}>MyGym Startup</p>
               <p style={{ color: "#4ade80", fontSize: "0.75rem", margin: 0 }}>● We are online!</p>
@@ -106,7 +106,7 @@ export default function ChatWidget() {
               style={{ flex: 1, border: "1px solid #e0e0e0", borderRadius: "8px", padding: "0.625rem 0.875rem", fontSize: "0.875rem", outline: "none", color: "#0f0f0f", background: "#f7f7f7" }}
             />
             <button onClick={send} disabled={loading}
-              style={{ background: "#c00", color: "#fff", border: "none", borderRadius: "8px", padding: "0.625rem 1rem", fontWeight: 700, fontSize: "0.875rem", cursor: "pointer", opacity: loading ? 0.6 : 1 }}>
+              style={{ background: "#1d6ae5", color: "#fff", border: "none", borderRadius: "8px", padding: "0.625rem 1rem", fontWeight: 700, fontSize: "0.875rem", cursor: "pointer", opacity: loading ? 0.6 : 1 }}>
               →
             </button>
           </div>
@@ -121,7 +121,7 @@ export default function ChatWidget() {
         display: "flex", alignItems: "center", gap: "0.625rem",
         boxShadow: "0 4px 20px rgba(0,0,0,0.25)", cursor: "pointer"
       }}>
-        <div style={{ width: "42px", height: "42px", borderRadius: "50%", background: "#c00", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "1.25rem", border: "2px solid #fff" }}>
+        <div style={{ width: "42px", height: "42px", borderRadius: "50%", background: "#1d6ae5", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "1.25rem", border: "2px solid #fff" }}>
           💪
         </div>
         <div style={{ textAlign: "left" }}>
