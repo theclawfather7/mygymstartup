@@ -236,16 +236,16 @@ export default function Home() {
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: "2rem" }}>
           {[
             {
-              first: "Julian",
-              name: "Julian Brown",
-              photo: "/julian-brown.png",
-              credentials: ["Co-Owner of The Yard Fitness", "Certified Personal Trainer", "Nutrition Fitness Specialist", "2021 AAU Mr. Universe", "16+ Years Experience", "No prior business experience when we started"],
-            },
-            {
               first: "Dave",
               name: "David Reuter",
               photo: "/dave-reuter.png",
               credentials: ["Co-Owner of The Yard Fitness", "B.S. Exercise Physiology", "Former D1 Wrestler & HS Wrestling Coach", "Competitive Bodybuilder", "15+ Years Experience", "No prior business experience when we started"],
+            },
+            {
+              first: "Julian",
+              name: "Julian Brown",
+              photo: "/julian-brown.png",
+              credentials: ["Co-Owner of The Yard Fitness", "Certified Personal Trainer", "Nutrition Fitness Specialist", "2021 AAU Mr. Universe", "16+ Years Experience", "No prior business experience when we started"],
             },
           ].map((i) => (
             <div key={i.name} style={{ background: "transparent", borderRadius: "12px", overflow: "hidden" }}>
