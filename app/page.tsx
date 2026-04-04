@@ -84,7 +84,9 @@ export default function Home() {
 
       {/* NAV */}
       <nav style={{ position: "fixed", top: 0, width: "100%", zIndex: 50, background: "rgba(10,10,10,0.85)", backdropFilter: "blur(12px)", borderBottom: "1px solid rgba(255,255,255,0.1)", padding: "1rem 2rem", display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-        <Image src="/logo.jpg" alt="MyGym Startup" width={160} height={56} style={{ height: "42px", width: "auto", objectFit: "contain" }} />
+        <div style={{ height: "40px", width: "120px", overflow: "hidden", position: "relative", borderRadius: "4px" }}>
+          <Image src="/logo.jpg" alt="MyGym Startup" fill style={{ objectFit: "cover", objectPosition: "left center" }} />
+        </div>
         <a href="#enroll" style={{ background: "#0f0f0f", color: "#fff", fontWeight: 600, padding: "0.55rem 1.25rem", borderRadius: "6px", fontSize: "0.875rem", letterSpacing: "0.01em" }}>
           Enroll — $197
         </a>
@@ -93,9 +95,6 @@ export default function Home() {
       {/* HERO */}
       <section style={{ padding: "8rem 2rem 6rem", textAlign: "center", position: "relative" }}>
         <div style={{ position: "relative", zIndex: 1, maxWidth: "720px", margin: "0 auto" }}>
-          <div style={{ marginBottom: "2rem" }}>
-            <Image src="/logo.jpg" alt="MyGym Startup" width={280} height={100} style={{ height: "80px", width: "auto", objectFit: "contain" }} />
-          </div>
           <p style={{ fontSize: "0.875rem", fontWeight: 700, letterSpacing: "0.12em", color: "#fff", textTransform: "uppercase", marginBottom: "1.5rem", textShadow: "0 1px 6px rgba(0,0,0,0.8)", background: "rgba(29,106,229,0.85)", display: "inline-block", padding: "0.3rem 0.875rem", borderRadius: "4px" }}>
             For Personal Trainers &amp; Fitness Coaches
           </p>
