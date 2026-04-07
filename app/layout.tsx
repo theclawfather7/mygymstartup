@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "https://mygymstartup.vercel.app/og-image.jpg",
+        url: "https://mygymstartup.vercel.app/og-v2.jpg",
         width: 1200,
         height: 630,
         alt: "MyGym Startup",
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "MyGym Startup — From Trainer to Owner",
     description: "Stop training other people's members. Build your own gym business the right way.",
-    images: ["https://mygymstartup.vercel.app/og-image.jpg"],
+    images: ["https://mygymstartup.vercel.app/og-v2.jpg"],
   },
 };
 
