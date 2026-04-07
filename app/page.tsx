@@ -84,9 +84,7 @@ export default function Home() {
 
       {/* NAV */}
       <nav style={{ position: "fixed", top: 0, width: "100%", zIndex: 50, background: "rgba(10,10,10,0.85)", backdropFilter: "blur(12px)", borderBottom: "1px solid rgba(255,255,255,0.1)", padding: "1rem 2rem", display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-        <div style={{ height: "40px", width: "120px", overflow: "hidden", position: "relative", borderRadius: "4px" }}>
-          <Image src="/logo.jpg" alt="MyGym Startup" fill style={{ objectFit: "cover", objectPosition: "left center" }} />
-        </div>
+        <Image src="/logo.png" alt="MyGym Startup" width={220} height={80} style={{ height: "52px", width: "auto", objectFit: "contain", mixBlendMode: "screen" }} />
         <a href="#enroll" style={{ background: "#0f0f0f", color: "#fff", fontWeight: 600, padding: "0.55rem 1.25rem", borderRadius: "6px", fontSize: "0.875rem", letterSpacing: "0.01em" }}>
           Enroll — $197
         </a>
