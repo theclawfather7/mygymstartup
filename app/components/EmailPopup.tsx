@@ -45,7 +45,7 @@ export default function EmailPopup() {
           <div style={{ textAlign: "center", padding: "1rem 0" }}>
             <div style={{ fontSize: "2rem", marginBottom: "0.875rem" }}>✓</div>
             <h3 style={{ fontWeight: 700, fontSize: "1.25rem", color: "#0f0f0f", marginBottom: "0.5rem" }}>You&apos;re in.</h3>
-            <p style={{ color: "#888", fontSize: "0.9375rem" }}>Your <strong style={{ color: "#1d6ae5" }}>10% off</strong> code is on its way.</p>
+            <p style={{ color: "#888", fontSize: "0.9375rem" }}>Your <strong style={{ color: "#e87722" }}>10% off</strong> code is on its way.</p>
           </div>
         ) : (
           <>
